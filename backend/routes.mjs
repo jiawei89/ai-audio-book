@@ -198,7 +198,7 @@ async function handleTtsGenerate(request, env, ctx) {
 // Tier catalog, from the pricing contract. Answers to any caller; selling is
 // gated by publicSalesAllowed in lib/site-config.json, currently false.
 const TIERS = [
-  { id: "free", price_usd: 0, cloud_minutes_per_month: 0, characters_per_run: 5000, voices: 6 },
+  { id: "free", price_usd: 0, cloud_minutes_per_month: 0, characters_per_run: 12000, voices: 6 },
   { id: "pro", price_usd: 12, intro_first_month_usd: 5, cloud_minutes_per_month: 90, characters_per_run: 50000, voices: 24 },
   { id: "pro-annual", price_usd: 120, monthly_equivalent_usd: 10, cloud_minutes_per_month: 90, characters_per_run: 50000, voices: 24 },
   { id: "studio", price_usd: 39, cloud_minutes_per_month: 400, characters_per_run: 200000, voices: 24 },

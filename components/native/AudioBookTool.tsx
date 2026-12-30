@@ -24,7 +24,7 @@ const SAMPLE_PASSAGE =
 
 const VOICES = ["af_heart", "af_bella", "am_adam", "am_michael", "bf_emma", "bm_george"] as const;
 type Voice = (typeof VOICES)[number];
-const MAX_CHARS = 5000;
+const MAX_CHARS = 12000;
 
 type ToolState = "idle" | "working" | "success" | "error";
 type ErrorKey = "toolErrorModel" | "toolErrorGenerate" | "toolErrorBusy" | "toolErrorTooLong";

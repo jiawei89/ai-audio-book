@@ -23,7 +23,7 @@
       "steps": [
         {
           "title": "Paste your text",
-          "body": "Drop in a passage up to 5,000 characters — a scene, a chapter draft, a product page. Chapter headings and dialogue marks are read as written."
+          "body": "Drop in a passage up to 12,000 characters — a scene, a chapter draft, a product page. Chapter headings and dialogue marks are read as written."
         },
         {
           "title": "Pick a narrator voice",
@@ -41,7 +41,7 @@
       "body": "The preview is the whole free product, and it has honest edges.",
       "items": [
         {
-          "title": "5,000 characters per run",
+          "title": "12,000 characters per run",
           "body": "Longer chapters need a paid plan, which narrates whole chapters in one go in the cloud."
         },
         {
@@ -121,7 +121,7 @@
   "faq": [
     {
       "question": "Is this really a free audiobook generator?",
-      "answer": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. You can preview as often as you like. Only saving files and whole-book delivery are paid."
+      "answer": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. You can preview as often as you like and download the preview as a WAV file. Whole-book production and a commercial license come with the paid plans."
     },
     {
       "question": "Can I do an epub to audiobook conversion?",
@@ -167,7 +167,7 @@
             "name": "Is this really a free audiobook generator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. Only saving files and whole-book delivery are paid."
+              "text": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. You can preview as often as you like and download the preview as a WAV file. Whole-book production and a commercial license come with the paid plans."
             }
           },
           {
@@ -175,7 +175,7 @@
             "name": "Does my text get uploaded anywhere?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free previews are generated on your own device, so that text is never uploaded. Paid cloud narration sends your text to the site's server to produce the finished files."
+              "text": "Free previews are generated on your own device, so that text is never uploaded. When you buy a plan, cloud narration sends your text to the site's server to produce the finished files."
             }
           }
         ]

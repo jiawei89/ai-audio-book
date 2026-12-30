@@ -23,7 +23,7 @@ const primary = {
 
   toolRegionLabel: "Text to audiobook narrator",
   toolPassageLabel: "Text passage",
-  toolPassageHint: "Up to 5,000 characters — a scene, a chapter draft, or a product page.",
+  toolPassageHint: "Up to 12,000 characters — a scene, a chapter draft, or a product page.",
   toolPassagePlaceholder: "Paste a scene or chapter from your manuscript…",
   toolVoiceLegend: "Narrator voice",
   toolVoice_af_heart: "Amelia — warm storyteller",
@@ -59,10 +59,10 @@ const primary = {
   toolErrorModel: "The narration voice could not load. Check your connection and try again — the voice model comes from its publisher's server.",
   toolErrorGenerate: "The narration stopped partway. Your text is unchanged — press Generate to try again.",
   toolErrorBusy: "One narration is still running — let it finish first.",
-  toolErrorTooLong: "The passage is over the 5,000-character preview limit — trim it, or split the chapter into two runs.",
+  toolErrorTooLong: "The passage is over the 12,000-character preview limit — trim it, or split the chapter into two runs.",
   toolRetry: "Try again",
   toolPrivacyLine: "Narration runs on your device — your text and audio never leave the browser.",
-  toolCharCount: "{count} / 5,000 characters",
+  toolCharCount: "{count} / 12,000 characters",
 
   contactNameLabel: "Your name",
   contactNamePlaceholder: "Amelia Lane",
