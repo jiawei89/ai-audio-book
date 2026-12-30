@@ -72,9 +72,9 @@
       "table": {
         "caption": "Plan differences",
         "columns": [
+          "Feature",
           "Free",
-          "Pro",
-          "Studio"
+          "Pro"
         ],
         "rows": [
           {

@@ -19,6 +19,10 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { fulfillStripeEvent, handleSiteApi } from "./backend/routes.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -196,13 +200,44 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+/**
+ * The site's own /api surface, in mount order: the platform auth kit first
+ * (Google sign-in + sessions; inert until the owner's broker pair is bound),
+ * then the owner relay (signed Stripe events forwarded by Shipsite's
+ * gateway, fulfilled by the site's own grant), then the backend contract's
+ * routes (contact, events, TTS usage, payments). A handler that declines
+ * (null) falls through; if none claims the path the static layer answers,
+ * so an unknown /api path gets the site's 404 page, never raw JSON.
+ */
+async function siteApi(request, env, ctx) {
+  const kit = await handleShipsiteAuth(request, env, { ctx }).catch(() => null);
+  if (kit) return kit;
+  const relay = await handleShipsiteRelay(request, env, { fulfill: (event) => fulfillStripeEvent(event, env) }).catch(() => null);
+  if (relay) return relay;
+  try {
+    return await handleSiteApi(request, env, ctx);
+  } catch (error) {
+    try { console.error(`site_api_failed:${String((error && error.message) || error).slice(0, 200)}`); } catch {}
+    return new Response(JSON.stringify({ error: "internal_error" }), {
+      status: 500,
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+    });
+  }
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
-    const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    const url = new URL(request.url);
+    let response;
+    if (url.pathname.startsWith("/api/")) {
+      response = await siteApi(request, env, ctx);
+    } else {
+      response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
+    }
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-b46eb2bf-3dc-ai-audio-book.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_b46eb2bf-3dc"
 
 [env.preview]
 name = "ai-audio-book-preview"
@@ -41,6 +42,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-b46eb2bf-3dc-ai-audio-book.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_b46eb2bf-3dc"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "ai-audio-book-preview"
+database_id = "47932b7e-6a81-4a7c-b72c-5fdae6887ec8"
 
 [env.production]
 name = "ai-audio-book"
@@ -61,3 +68,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-b46eb2bf-3dc-ai-audio-book.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_b46eb2bf-3dc"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "ai-audio-book-prod"
+database_id = "96bafdba-8bb8-49a5-a8d4-7b6160e2f375"

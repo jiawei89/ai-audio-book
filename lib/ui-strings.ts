@@ -12,13 +12,82 @@
 // that does import it ships only these strings, never lib/site-config.json.
 // A new language is then a data change: add its entry below and its pages
 // under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  skipToMain: "Skip to the narrator",
+  menuOpen: "Open the menu",
+  menuClose: "Close the menu",
+  headerCta: "Narrate a passage",
+  faqHeading: "Questions about the free preview",
+
+  toolRegionLabel: "Text to audiobook narrator",
+  toolPassageLabel: "Text passage",
+  toolPassageHint: "Up to 5,000 characters — a scene, a chapter draft, or a product page.",
+  toolPassagePlaceholder: "Paste a scene or chapter from your manuscript…",
+  toolVoiceLegend: "Narrator voice",
+  toolVoice_af_heart: "Amelia — warm storyteller",
+  toolVoice_af_bella: "Bella — bright and lively",
+  toolVoice_am_adam: "Adam — steady and deep",
+  toolVoice_am_michael: "Michael — calm newsreader",
+  toolVoice_bf_emma: "Emma — crisp British",
+  toolVoice_bm_george: "George — classic British",
+  toolGenerate: "Generate the narration",
+  toolGenerateEmpty: "Paste your passage first",
+  toolGenerateWorking: "Narrating…",
+  toolPrepLine: "Preparing the narration voice — the first load fetches the model, about 90 MB, once.",
+  toolPrepPct: "{pct}% of the voice model loaded",
+  toolStageSentence: "Narrating part {done} of {total}",
+  toolStageSeconds: "{seconds} of audio ready",
+  toolOutputEmpty: "Press Generate and your narration appears here, with a player and a WAV download.",
+  toolResultTitle: "Narration preview",
+  toolNarratedBy: "Narrated by {name}",
+  toolDurationLine: "{time} at 24 kHz",
+  toolPlay: "Play the narration",
+  toolPause: "Pause the narration",
+  toolPlayShort: "Play",
+  toolPauseShort: "Pause",
+  toolSeekLabel: "Seek through the narration",
+  toolWaveLabel: "Narration waveform",
+  toolDownload: "Download WAV",
+  toolDownloadAria: "Download the narration as a WAV file",
+  toolAnother: "Narrate another passage",
+  toolSampleUse: "Try a sample passage",
+  toolSampleUndo: "Undo — restore my text",
+  toolSampleTag: "Sample passage",
+  toolSampleNote: "A short original passage, narrated by this same tool on your device.",
+  toolErrorModel: "The narration voice could not load. Check your connection and try again — the voice model comes from its publisher's server.",
+  toolErrorGenerate: "The narration stopped partway. Your text is unchanged — press Generate to try again.",
+  toolErrorBusy: "One narration is still running — let it finish first.",
+  toolErrorTooLong: "The passage is over the 5,000-character preview limit — trim it, or split the chapter into two runs.",
+  toolRetry: "Try again",
+  toolPrivacyLine: "Narration runs on your device — your text and audio never leave the browser.",
+  toolCharCount: "{count} / 5,000 characters",
+
+  contactNameLabel: "Your name",
+  contactNamePlaceholder: "Amelia Lane",
+  contactEmailLabel: "Email for the reply",
+  contactMessageLabel: "Your message",
+  contactMessagePlaceholder: "What did you expect, and what happened instead?",
+  contactSubmit: "Send the message",
+  contactSending: "Sending…",
+  contactSuccess: "Your message is stored. The site's owner reads it and replies by email.",
+  contactError: "The message could not be stored. Check your connection and try again.",
+  contactInvalid: "Add your name, a valid email address, and at least 20 characters of message.",
+  contactPrivacyNote: "Only your message and reply address are stored — nothing else.",
+
+  billingPeriodLabel: "Billing period",
+  pricingMonthly: "Monthly",
+  pricingYearly: "Yearly",
+  pricingYearlySave: "Save 17% with yearly billing",
+  planFreeCta: "Start the free preview",
+  planAsk: "Questions about a plan? Write to us",
+  faqHeadingLegal: "Questions, answered",
+  tableCheckedPrefix: "Last checked",
+
+  comingSoonFlag: "Planned — not for sale yet",
+  freeBadge: "Free today",
+  footerShipsite: "Site built and hosted on ShipSite",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
@@ -28,8 +97,7 @@ export type UiStrings = Record<UiStringKey, string>;
  * for that market, not translated word for word: its examples, units and
  * genres are the ones its visitors know. A key left out shows the primary
  * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
-};
+const translations: Record<string, Partial<UiStrings>> = {};
 
 /** The strings of one language, the primary text filling any key it lacks. */
 export function uiStringsFor(language: string): UiStrings {
