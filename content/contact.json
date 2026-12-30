@@ -1,0 +1,36 @@
+{
+  "title": "Contact AI Audio Book",
+  "description": "Questions about a preview, a plan, a refund or a result that sounds wrong? Write through the form on this page.",
+  "h1": "Contact AI Audio Book",
+  "heroText": "Write to the site's owner through the form below. Messages go to the mailbox this site keeps for its owner.",
+  "ctas": [
+    {
+      "label": "Send the message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What you can write about",
+      "body": "A result that sounds wrong (include the text you pasted, the voice, and what you expected), a feature you are missing, a question about plans or billing, or a privacy or deletion request.",
+      "items": [
+        {
+          "title": "Plans and billing",
+          "body": "See current [plans and prices](/pricing/), then write here with any question the page does not answer."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What helps us act on it",
+      "body": "For a wrong result: the exact input and the expected one. For a billing question: the email address you paid with and roughly when. One topic per message keeps the answer fast."
+    },
+    {
+      "id": "not-handled",
+      "title": "What this site cannot help with",
+      "body": "Narrating books you do not hold the rights to, store submission on your behalf, and questions about other sites' products."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Privacy Policy — AI Audio Book",
+  "description": "How AI Audio Book handles your text and audio: the free text to speech tool runs on your own device and uploads nothing; cloud minutes send your input to our server.",
+  "h1": "Privacy Policy",
+  "heroText": "This page explains what reaches our server and what never leaves your device, so you can use the tool knowing exactly where your text goes.",
+  "ctas": [
+    {
+      "label": "Try the free tool",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Ask a privacy question",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "data-we-process",
+      "title": "What we process",
+      "body": "The free text to speech tool runs entirely in your browser. The passage you paste and the character voices you try are turned into audio on your own device, and that text and audio are never uploaded to us.",
+      "items": [
+        {
+          "title": "Free use on your device",
+          "body": "No sign-in, no account, no counter. Your text and the generated audio stay with you."
+        },
+        {
+          "title": "Cloud audio minutes",
+          "body": "When you use a paid plan's cloud audio minutes, the text you submit is sent to our server to generate longer, batch audio. Each cloud minute sends that input to the server."
+        },
+        {
+          "title": "Payments",
+          "body": "Payments are handled by our payment provider. We never see or store your card details."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success, duration and character count) so we can see the tool is working; it holds no passage text, no audio and nothing that identifies you. A free preview is generated in your own browser, so your manuscript text and the WAV file stay on your computer unless you choose to share them.",
+      "items": [
+        {
+          "title": "Nothing uploaded",
+          "body": "Free previews never touch a server: the voice model runs in your browser, and the WAV is written by your own browser when you press Download."
+        },
+        {
+          "title": "Anonymous job notes only",
+          "body": "Each job leaves an anonymous note that it finished and how long it took, kept in aggregate counts. There is no copy of your text or your audio to lose or leak."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "title": "How long we keep things",
+      "body": "We keep no visitor accounts, so there is no profile of you to hold. Temporary copies of text submitted through cloud audio minutes are kept only as long as needed to generate the audio, then deleted. We keep purchase records (plan, amount, date) for billing, tax and refund handling, and nothing else."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices and requests",
+      "body": "You can clear your browser's local storage at any time to erase everything the free tool kept on your device. To ask about a purchase record, request deletion, or report anything that looks wrong, write through the form on the contact page and say which plan you used and when.",
+      "items": [
+        {
+          "title": "Deletion requests",
+          "body": "Tell us the email you paid with and the date of the charge, and we will delete the purchase records tied to it."
+        },
+        {
+          "title": "Questions about the tool",
+          "body": "Audiobook samples you generate in the browser are yours; we have no copy of them and cannot recover one for you."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the free tool send my text to your server?",
+      "answer": "No. The free text to speech conversion runs on your own device, so your passage and its audio never leave your browser. Only paid cloud audio minutes involve our server, and they send only the text you choose to submit."
+    },
+    {
+      "question": "Do I need to create an account?",
+      "answer": "Not to use the free tool, and not to buy: checkout collects only what the payment provider needs. There are no visitor profiles on this site, so there is no marketing account to delete."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Audio Book"
+    }
+  }
+}

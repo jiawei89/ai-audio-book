@@ -1,0 +1,88 @@
+{
+  "title": "Refund Policy — AI Audio Book",
+  "description": "AI Audio Book refunds your first paid month or year in full within 14 days, no questions asked. Here is how to ask for one and when it applies.",
+  "h1": "Refund Policy",
+  "heroText": "If a paid plan is not what you expected, you can have your money back. This page says exactly when and how.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "See what plans cost",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "refund-promise",
+      "title": "The 14-day promise",
+      "body": "Your first payment on any plan is refundable in full for 14 days from the day you are charged, for any reason, one refund per customer. Ask through the form on the contact page: name the plan, the date of the charge and the email you paid with, and we process the refund back to your original payment method.",
+      "items": [
+        {
+          "title": "Renewal charges",
+          "body": "A renewal can be refunded if you ask within 14 days of that charge and you have used none of that period's cloud audio minutes."
+        },
+        {
+          "title": "After 14 days",
+          "body": "You can still cancel anytime so no further charge happens; the current period simply runs out."
+        }
+      ]
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to ask",
+      "body": "Open the contact page, choose the billing subject, and include three things: the email you paid with, the date of the charge, and whether you have used cloud audio minutes in the current period. We answer refund requests within two business days, and refunds reach your card within the provider's usual processing time.",
+      "steps": [
+        {
+          "title": "Write to us",
+          "body": "Use the contact form with your payment email, the charge date and the plan name."
+        },
+        {
+          "title": "We confirm",
+          "body": "We reply within two business days to confirm the refund and the amount."
+        },
+        {
+          "title": "Money returns",
+          "body": "The refund goes back to your original payment method through the payment provider."
+        }
+      ]
+    },
+    {
+      "id": "when-no-refund",
+      "title": "When a refund does not apply",
+      "body": "A refund covers the plan fee itself. It does not cover a second first-month refund on the same account, or requests made more than 14 days after a renewal charge where the period's minutes were partly used. To give a sense of scale: 90 cloud audio minutes a month makes roughly 15,000 words of finished audio at a typical audiobook pace of about 10,000 words per hour, so it is easy to check whether a plan fit your book before the 14 days run out.",
+      "items": [
+        {
+          "title": "Cancellation is always available",
+          "body": "You never need a refund to stop paying: cancel in your account or write to us, and no further charge happens."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund if I already used some of my minutes?",
+      "answer": "Yes, within the first 14 days. The promise applies to your first payment regardless of use. After 14 days, a renewal is refundable only if none of that period's cloud audio minutes were used."
+    },
+    {
+      "question": "How long does a refund take?",
+      "answer": "We confirm within two business days of your message through the contact form. Your payment provider then posts the money back to your card, usually within a few more business days."
+    },
+    {
+      "question": "What happens to my unused minutes after a refund?",
+      "answer": "The refund ends the plan, so the remaining cloud audio minutes for that period are closed along with it. The free in-browser tool keeps working the same as always."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Audio Book"
+    }
+  }
+}
