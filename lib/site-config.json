@@ -6,612 +6,309 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Audio Book — Turn Text Into an Audiobook, Free",
-    "description": "Paste any text, pick a narrator voice, and hear AI narration right in your browser — a free audiobook generator with no sign-up. Save MP3 chapters and full books on a paid plan.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "ffb426eaafc4e60c4dcfb699034c149196b5a6a05a7297b985c4c469284d2acd",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:59526c20a48c3a29924c90b9993b670a8943d3597937bcd53aa5208b5c8d26cd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
-    "description": "Preview free in your browser forever. Pro is $12 a month for 90 cloud audio minutes; Studio is $39 a month for whole-book M4B. First month of Pro is $5 for new customers.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "c39877cc0aa11b7bd9de9ffa0f6fac653a59cece112058af752d132be0d424ee",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:7c95e991ffb1820827d6913cd113405d6bc9e657a7b6636e8004faf93c5743ba",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact AI Audio Book",
-    "description": "Questions about a preview, a plan, a refund or a result that sounds wrong? Write through the form on this page.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "07f81baa097841b00815c14615025af7fea2db20358243461126b0f5cbb05324",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:2f3663668843a254e470153052c3c44bdb0f00e7c82b535fb4cfd4068e065b1e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — AI Audio Book",
-    "description": "How AI Audio Book handles your text and audio: the free text to speech tool runs on your own device and uploads nothing; cloud minutes send your input to our server.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1417cd8328d25534d6a3ecae4eeea8dd7fad37173371876ddb1fffff8302cd20",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:01b07203040a9d43566bf09a8d941733a70d8f4f22d2c3b0c18e7bfbcd1a1a4f",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service — AI Audio Book",
-    "description": "The terms for using AI Audio Book: the free in-browser audiobook generator, paid cloud audio minutes, what you may generate, and how billing works.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "12680ee0ef626dc7df1771cbfc5bf34ab724bb2099845486648a3d4a9a0541a7",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:2808c43758100615c62981518845503b52e1490d1391cf9fbfb962bfc4f839eb",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — AI Audio Book",
-    "description": "AI Audio Book uses only the cookies needed to keep the tool working and to run payments. No advertising or cross-site tracking cookies.",
-    "index": true,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy — AI Audio Book",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "a0c385f15d7a36e2850ab593cec833ff028f879d815b9f9584a5bf8e2acb8fcd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:727419da1a4d2085d9d10db8ff64e78638006dd68ffab3f196b16d1e2a07b839",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy — AI Audio Book",
-    "description": "AI Audio Book refunds your first paid month or year in full within 14 days, no questions asked. Here is how to ask for one and when it applies.",
-    "index": true,
-    "canonical": "/refund/",
-    "navLabel": "Refund Policy — AI Audio Book",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "760ed0db38cbbd8d345f9bf37d6abade272ad6e2cc8a92d52cbba557da86a6f6",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:3479307b71be27dbe38d7185f1e544ef23cdef0380b9496ea2a6f5e5a50dbf76",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-30"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Audio Book — Turn Text Into an Audiobook, Free",
+      "description": "Paste any text, pick a narrator voice, and hear AI narration right in your browser — a free audiobook generator with no sign-up. Save MP3 chapters and full books on a paid plan.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "ffb426eaafc4e60c4dcfb699034c149196b5a6a05a7297b985c4c469284d2acd",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:59526c20a48c3a29924c90b9993b670a8943d3597937bcd53aa5208b5c8d26cd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
+      "description": "Preview free in your browser forever. Pro is $12 a month for 90 cloud audio minutes; Studio is $39 a month for whole-book M4B. First month of Pro is $5 for new customers.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "c39877cc0aa11b7bd9de9ffa0f6fac653a59cece112058af752d132be0d424ee",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:7c95e991ffb1820827d6913cd113405d6bc9e657a7b6636e8004faf93c5743ba",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact AI Audio Book",
+      "description": "Questions about a preview, a plan, a refund or a result that sounds wrong? Write through the form on this page.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "07f81baa097841b00815c14615025af7fea2db20358243461126b0f5cbb05324",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:2f3663668843a254e470153052c3c44bdb0f00e7c82b535fb4cfd4068e065b1e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — AI Audio Book",
+      "description": "How AI Audio Book handles your text and audio: the free text to speech tool runs on your own device and uploads nothing; cloud minutes send your input to our server.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1417cd8328d25534d6a3ecae4eeea8dd7fad37173371876ddb1fffff8302cd20",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:01b07203040a9d43566bf09a8d941733a70d8f4f22d2c3b0c18e7bfbcd1a1a4f",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service — AI Audio Book",
+      "description": "The terms for using AI Audio Book: the free in-browser audiobook generator, paid cloud audio minutes, what you may generate, and how billing works.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "12680ee0ef626dc7df1771cbfc5bf34ab724bb2099845486648a3d4a9a0541a7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2808c43758100615c62981518845503b52e1490d1391cf9fbfb962bfc4f839eb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — AI Audio Book",
+      "description": "AI Audio Book uses only the cookies needed to keep the tool working and to run payments. No advertising or cross-site tracking cookies.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy — AI Audio Book",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "a0c385f15d7a36e2850ab593cec833ff028f879d815b9f9584a5bf8e2acb8fcd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:727419da1a4d2085d9d10db8ff64e78638006dd68ffab3f196b16d1e2a07b839",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy — AI Audio Book",
+      "description": "AI Audio Book refunds your first paid month or year in full within 14 days, no questions asked. Here is how to ask for one and when it applies.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy — AI Audio Book",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "760ed0db38cbbd8d345f9bf37d6abade272ad6e2cc8a92d52cbba557da86a6f6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3479307b71be27dbe38d7185f1e544ef23cdef0380b9496ea2a6f5e5a50dbf76",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#0e2a2f",
-  "surface": "#173b42",
-  "text": "#eaf2f0",
-  "accent": "#e4b15c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A single-column tool stage under a quiet header; long copy b",
-  "navigationModel": "The header names the visitor's jobs: the tool (home), Pricin",
-  "heroComposition": "One compact Spectral title line, then the tool frame filling",
-  "radiusFamily": "One family: 16px panels, 10px controls; a nested corner is t",
-  "buttonGeometry": "Flat solid fills, 48px tall, 10px radius; primary brass with",
-  "surfaceTreatment": "Panels sit one tone step above the deep petrol ground, fill",
-  "backgroundTexture": "None — the flat night ground lets the brass voice line suppl",
-  "dataDisplay": "Tables read like a ledger: aligned numeric columns, quiet ru",
-  "iconLanguage": "Minimal single-weight geometric glyphs (play, pause, downloa",
-  "sectionSequence": [
-    "tool-stage",
-    "how-it-works-limits-margin-notes",
-    "why-free-with-the-competitor-price-table",
-    "faq",
-    "closing-action-back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "The voice line waveform bars rise and fall only while audio",
-    "The result band fades in over 200ms when narration is ready",
-    "Buttons answer a press by deepening one tone step"
-  ],
-  "typeScale": 1.35,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 70,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#0e2a2f",
     "surface": "#173b42",
     "text": "#eaf2f0",
     "accent": "#e4b15c",
-    "secondary": "#9dc3bd",
-    "gradient": {
-      "angle": 180,
-      "from": "#283a34",
-      "to": "#4e533d"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A single-column tool stage under a quiet header; long copy b",
+    "navigationModel": "The header names the visitor's jobs: the tool (home), Pricin",
+    "heroComposition": "One compact Spectral title line, then the tool frame filling",
+    "radiusFamily": "One family: 16px panels, 10px controls; a nested corner is t",
+    "buttonGeometry": "Flat solid fills, 48px tall, 10px radius; primary brass with",
+    "surfaceTreatment": "Panels sit one tone step above the deep petrol ground, fill",
+    "backgroundTexture": "None — the flat night ground lets the brass voice line suppl",
+    "dataDisplay": "Tables read like a ledger: aligned numeric columns, quiet ru",
+    "iconLanguage": "Minimal single-weight geometric glyphs (play, pause, downloa",
+    "sectionSequence": [
+      "tool-stage",
+      "how-it-works-limits-margin-notes",
+      "why-free-with-the-competitor-price-table",
+      "faq",
+      "closing-action-back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The voice line waveform bars rise and fall only while audio",
+      "The result band fades in over 200ms when narration is ready",
+      "Buttons answer a press by deepening one tone step"
+    ],
+    "typeScale": 1.35,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 70,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#0e2a2f",
+      "surface": "#173b42",
+      "text": "#eaf2f0",
+      "accent": "#e4b15c",
+      "secondary": "#9dc3bd",
+      "gradient": {
+        "angle": 180,
+        "from": "#283a34",
+        "to": "#4e533d"
+      },
+      "font": "Manrope, 'Segoe UI', sans-serif",
+      "headingFont": "Spectral, Georgia, serif"
     },
-    "font": "Manrope, 'Segoe UI', sans-serif",
-    "headingFont": "Spectral, Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one compact display line at the top of the stage, nothing ab",
-    "tool": "One bounded night-panel frame holding every control of the l",
-    "cards": "Flat panels one tone step from the ground, equal gaps, no ic",
-    "faq": "native details rows, 44px questions, separated by spacing on",
-    "footer": "A quiet band one tone step from the ground, voice-line mark",
-    "notReadyButton": "same brass fill at opacity .55 with aria-disabled=\"true\" and",
-    "primaryButton": "brass #D9A441 fill, dark ink label, deepens on hover and pre",
-    "select": "appearance:none with a brass chevron drawn as a wrapped ::af"
-  },
-  "aestheticDirection": "night reading booth",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.3
+    "variantDefaults": {
+      "hero": "one compact display line at the top of the stage, nothing ab",
+      "tool": "One bounded night-panel frame holding every control of the l",
+      "cards": "Flat panels one tone step from the ground, equal gaps, no ic",
+      "faq": "native details rows, 44px questions, separated by spacing on",
+      "footer": "A quiet band one tone step from the ground, voice-line mark",
+      "notReadyButton": "same brass fill at opacity .55 with aria-disabled=\"true\" and",
+      "primaryButton": "brass #D9A441 fill, dark ink label, deepens on hover and pre",
+      "select": "appearance:none with a brass chevron drawn as a wrapped ::af"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 1,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Hear your book before you sell it.",
-    "lede": "Paste a passage, pick a narrator voice, and hear AI narration right in your browser — free, no sign-up."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav",
-        "variant": "dark header, brand mark left, three links grouped centre-rig"
+    "aestheticDirection": "night reading booth",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.3
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line reading as the tool's name; nothing b",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "one bounded night-panel frame: large passage textarea on top",
-        "capability": "text-to-audiobook-preview"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "plain numbered steps at text size, no ornament digits",
-                "source": "how-it-works"
-              }
-            ]
-          },
-          {
-            "type": "aside",
-            "span": 5,
-            "sticky": true,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "four flat margin-note cards, one tone step from the ground,",
-                "source": "limits"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "prose",
-            "source": "why-free"
-          },
-          {
-            "type": "table",
-            "source": "why-free",
-            "mobilePresentation": "cards"
-          }
-        ]
-      },
-      {
-        "type": "faq",
-        "variant": "native details, 44px question rows, separated by spacing onl"
-      },
-      {
-        "type": "actions",
-        "variant": "one brass button with the tool's own verb, linking to the to",
-        "source": "closing"
-      },
-      {
-        "type": "footer",
-        "variant": "quiet footer band, one tone step from the ground, voice-line"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 1,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one compact title line with the billing toggle beside it; no",
-          "emphasis": "lead"
-        },
-        {
-          "type": "cards",
-          "variant": "three plan cards side by side, Pro highlighted with an accen",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "variant": "differences-only table with the Pro column tinted",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Hear your book before you sell it.",
+      "lede": "Paste a passage, pick a narrator voice, and hear AI narration right in your browser — free, no sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "form",
-                  "capability": "contact-message",
-                  "children": [
-                    {
-                      "type": "input",
-                      "label": "Your name",
-                      "name": "name",
-                      "required": true
-                    },
-                    {
-                      "type": "input",
-                      "label": "Your email",
-                      "name": "email",
-                      "required": true,
-                      "inputType": "email"
-                    },
-                    {
-                      "type": "textarea",
-                      "label": "Your message",
-                      "name": "message",
-                      "required": true
-                    }
-                  ]
-                },
-                {
-                  "type": "prose",
-                  "source": "what-to-write"
-                },
-                {
-                  "type": "prose",
-                  "source": "what-to-include"
-                }
-              ]
-            },
-            {
-              "type": "aside",
-              "span": 5,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "flat margin-note card",
-                  "source": "not-handled"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "data-we-process"
-        },
-        {
-          "type": "prose",
-          "source": "retention"
-        },
-        {
-          "type": "prose",
-          "source": "your-rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "service"
-        },
-        {
-          "type": "prose",
-          "source": "acceptable-use"
-        },
-        {
-          "type": "prose",
-          "source": "billing"
-        },
-        {
-          "type": "prose",
-          "source": "disclaimer"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "cookies-we-use"
-        },
-        {
-          "type": "table",
-          "source": "cookies-we-use",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "prose",
-          "source": "managing-cookies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "refund-promise"
-        },
-        {
-          "type": "steps",
-          "source": "how-to-request"
-        },
-        {
-          "type": "prose",
-          "source": "when-no-refund"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -686,456 +383,785 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line with the billing toggle beside it; no",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "three plan cards side by side, Pro highlighted with an accen",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "differences-only table with the Pro column tinted",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "form",
+                    "capability": "contact-message",
+                    "children": [
+                      {
+                        "type": "input",
+                        "label": "Your name",
+                        "name": "name",
+                        "required": true
+                      },
+                      {
+                        "type": "input",
+                        "label": "Your email",
+                        "name": "email",
+                        "required": true,
+                        "inputType": "email"
+                      },
+                      {
+                        "type": "textarea",
+                        "label": "Your message",
+                        "name": "message",
+                        "required": true
+                      }
+                    ]
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-to-write"
+                  },
+                  {
+                    "type": "prose",
+                    "source": "what-to-include"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "flat margin-note card",
+                    "source": "not-handled"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "data-we-process"
+          },
+          {
+            "type": "prose",
+            "source": "retention"
+          },
+          {
+            "type": "prose",
+            "source": "your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "service"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "billing"
+          },
+          {
+            "type": "prose",
+            "source": "disclaimer"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-we-use"
+          },
+          {
+            "type": "table",
+            "source": "cookies-we-use",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "refund-promise"
+          },
+          {
+            "type": "steps",
+            "source": "how-to-request"
+          },
+          {
+            "type": "prose",
+            "source": "when-no-refund"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav",
+            "variant": "dark header, brand mark left, three links grouped centre-rig"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line reading as the tool's name; nothing b",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one bounded night-panel frame: large passage textarea on top",
+            "capability": "text-to-audiobook-preview"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "plain numbered steps at text size, no ornament digits",
+                    "source": "how-it-works"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 5,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four flat margin-note cards, one tone step from the ground,",
+                    "source": "limits"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "why-free"
+              },
+              {
+                "type": "table",
+                "source": "why-free",
+                "mobilePresentation": "cards"
+              }
+            ]
+          },
+          {
+            "type": "faq",
+            "variant": "native details, 44px question rows, separated by spacing onl"
+          },
+          {
+            "type": "actions",
+            "variant": "one brass button with the tool's own verb, linking to the to",
+            "source": "closing"
+          },
+          {
+            "type": "footer",
+            "variant": "quiet footer band, one tone step from the ground, voice-line"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [
-  {
-    "id": "contact-message",
-    "title": "Send a message",
-    "summary": "The contact page's working message form: name, email and message are validated in the browser and delivered to the site's owner mailbox.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The form posts to the site's own contact route and is stored only for answering the message.",
-    "inputs": [
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Your name",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Your email",
-        "required": true
-      },
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true
-      }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Confirmation"
-      }
-    ],
-    "states": {
-      "idle": "Empty form with a Send the message button",
-      "working": "Sending…",
-      "success": "Your message was sent. We reply within two business days.",
-      "error": "The message could not be sent — check your connection and try again.",
-      "empty": "Fields show what to write"
-    },
-    "validation": [
-      {
-        "id": "email-format",
-        "rule": "email must contain @",
-        "message": "Add the email you can be reached at"
-      },
-      {
-        "id": "message-length",
-        "rule": "message at least 20 characters",
-        "message": "Tell us a little more so we can act on it"
-      }
-    ],
-    "limits": {
-      "maxInputBytes": 20000,
-      "notes": "One topic per message"
-    },
-    "telemetry": [
-      "contact-submit"
-    ]
-  }
-],
-  "toolSpecs": [
-  {
-    "id": "text-to-audiobook-preview",
-    "title": "Free narration preview",
-    "jtbd": "Given a text passage and a picked narrator voice, synthesize playable speech audio of that passage on the visitor's device with Kokoro-82M (kokoro-js), needing no site key and no sign-in.",
-    "inputs": [
-      {
-        "id": "passage",
-        "kind": "text",
-        "label": "Text passage",
-        "placeholder": "Paste a scene or chapter from your manuscript…",
-        "required": true,
-        "multiline": true,
-        "typical": {
-          "kind": "text",
-          "profile": "a scene or chapter draft, 200-5,000 characters of English prose"
-        }
-      },
-      {
-        "id": "voice",
-        "kind": "select",
-        "label": "Narrator voice",
-        "required": true,
-        "options": [
-          {
-            "value": "af_heart",
-            "label": "Amelia — warm storyteller"
-          },
-          {
-            "value": "af_bella",
-            "label": "Bella — bright and lively"
-          },
-          {
-            "value": "am_adam",
-            "label": "Adam — steady and deep"
-          },
-          {
-            "value": "am_michael",
-            "label": "Michael — calm newsreader"
-          },
-          {
-            "value": "bf_emma",
-            "label": "Emma — crisp British"
-          },
-          {
-            "value": "bm_george",
-            "label": "George — classic British"
-          }
-        ]
-      }
-    ],
-    "output": {
-      "label": "A playable narration preview",
-      "description": "The synthesized audio plays in an in-frame player with the voice line waveform, elapsed time and Play/Pause; a Download WAV button saves the file. The Kokoro-82M model loads in the visitor's browser o"
-    },
-    "acceptance": [
-      {
-        "id": "paste-and-hear",
-        "given": {
-          "passage": "Chapter One\n\nThe lighthouse keeper counted the ships and wrote their names in his ledger.",
-          "voice": "af_heart"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Narrated by Amelia"
-          }
+    {
+      "id": "contact-message",
+      "title": "Send a message",
+      "summary": "The contact page's working message form: name, email and message are validated in the browser and delivered to the site's owner mailbox.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim"
         ],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "success",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "expect-audio"
-          },
-          {
-            "do": "download",
-            "target": "Download WAV",
-            "type": "wav",
-            "minSeconds": 1
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The form posts to the site's own contact route and is stored only for answering the message.",
+      "inputs": [
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Your name",
+          "required": true
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Confirmation"
+        }
+      ],
+      "states": {
+        "idle": "Empty form with a Send the message button",
+        "working": "Sending…",
+        "success": "Your message was sent. We reply within two business days.",
+        "error": "The message could not be sent — check your connection and try again.",
+        "empty": "Fields show what to write"
+      },
+      "validation": [
+        {
+          "id": "email-format",
+          "rule": "email must contain @",
+          "message": "Add the email you can be reached at"
+        },
+        {
+          "id": "message-length",
+          "rule": "message at least 20 characters",
+          "message": "Tell us a little more so we can act on it"
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "One topic per message"
+      },
+      "telemetry": [
+        "contact-submit"
+      ]
+    }
+  ],
+  "toolSpecs": [
+    {
+      "id": "text-to-audiobook-preview",
+      "title": "Free narration preview",
+      "jtbd": "Given a text passage and a picked narrator voice, synthesize playable speech audio of that passage on the visitor's device with Kokoro-82M (kokoro-js), needing no site key and no sign-in.",
+      "inputs": [
+        {
+          "id": "passage",
+          "kind": "text",
+          "label": "Text passage",
+          "placeholder": "Paste a scene or chapter from your manuscript…",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "a scene or chapter draft, 200-5,000 characters of English prose"
           }
-        ]
-      }
+        },
+        {
+          "id": "voice",
+          "kind": "select",
+          "label": "Narrator voice",
+          "required": true,
+          "options": [
+            {
+              "value": "af_heart",
+              "label": "Amelia — warm storyteller"
+            },
+            {
+              "value": "af_bella",
+              "label": "Bella — bright and lively"
+            },
+            {
+              "value": "am_adam",
+              "label": "Adam — steady and deep"
+            },
+            {
+              "value": "am_michael",
+              "label": "Michael — calm newsreader"
+            },
+            {
+              "value": "bf_emma",
+              "label": "Emma — crisp British"
+            },
+            {
+              "value": "bm_george",
+              "label": "George — classic British"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "A playable narration preview",
+        "description": "The synthesized audio plays in an in-frame player with the voice line waveform, elapsed time and Play/Pause; a Download WAV button saves the file. The Kokoro-82M model loads in the visitor's browser o"
+      },
+      "acceptance": [
+        {
+          "id": "paste-and-hear",
+          "given": {
+            "passage": "Chapter One\n\nThe lighthouse keeper counted the ships and wrote their names in his ledger.",
+            "voice": "af_heart"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Narrated by Amelia"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "expect-audio"
+            },
+            {
+              "do": "download",
+              "target": "Download WAV",
+              "type": "wav",
+              "minSeconds": 1
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "kokoro-js runs Kokoro-82M entirely in the visitor's browser; the pasted text and the generated audio never leave the device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "file-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "kokoro-js runs Kokoro-82M entirely in the visitor's browser; the pasted text and the generated audio never leave the device."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"toolPromises":["Given a text passage and a picked narrator voice, synthesize playable speech audio of that passage on the visitor's device with Kokoro-82M (kokoro-js), needing no site key and no sign-in."],"requiresAuth":true,"requiresBilling":false},
+    "toolPromises": [
+      "Given a text passage and a picked narrator voice, synthesize playable speech audio of that passage on the visitor's device with Kokoro-82M (kokoro-js), needing no site key and no sign-in."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "56e005570880719ec118c6340c974d9b748d10788e024d632a5387b3d814ce97",
   "assetPlan": [
-  {
-    "path": "/images/entities/book2speech-premium.svg",
-    "subject": "Book2Speech",
-    "purpose": "",
-    "alt": "Book2Speech",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "book2speech-premium",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/elevenlabs-hourly.svg",
-    "subject": "ElevenLabs",
-    "purpose": "",
-    "alt": "ElevenLabs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "elevenlabs-hourly",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/naturalreader-premium.svg",
-    "subject": "NaturalReader",
-    "purpose": "",
-    "alt": "NaturalReader",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "naturalreader-premium",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-chars.svg",
-    "subject": "Characters per run",
-    "purpose": "",
-    "alt": "Characters per run",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-chars",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-voices.svg",
-    "subject": "Narrator voices",
-    "purpose": "",
-    "alt": "Narrator voices",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-voices",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-mp3.svg",
-    "subject": "Per-chapter MP3 download",
-    "purpose": "",
-    "alt": "Per-chapter MP3 download",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-mp3",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-casting.svg",
-    "subject": "Voice cast per character",
-    "purpose": "",
-    "alt": "Voice cast per character",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-casting",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-m4b.svg",
-    "subject": "Chaptered M4B with chapter markers",
-    "purpose": "",
-    "alt": "Chaptered M4B with chapter markers",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-m4b",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-queue.svg",
-    "subject": "Priority cloud queue",
-    "purpose": "",
-    "alt": "Priority cloud queue",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-queue",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cmp-license.svg",
-    "subject": "Commercial use license",
-    "purpose": "",
-    "alt": "Commercial use license",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cmp-license",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cookie-session.svg",
-    "subject": "Session cookie",
-    "purpose": "",
-    "alt": "Session cookie",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cookie-session",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/cookie-payment.svg",
-    "subject": "Payment provider cookies",
-    "purpose": "",
-    "alt": "Payment provider cookies",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "cookie-payment",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/entities/book2speech-premium.svg",
+      "subject": "Book2Speech",
+      "purpose": "",
+      "alt": "Book2Speech",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "book2speech-premium",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/elevenlabs-hourly.svg",
+      "subject": "ElevenLabs",
+      "purpose": "",
+      "alt": "ElevenLabs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "elevenlabs-hourly",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/naturalreader-premium.svg",
+      "subject": "NaturalReader",
+      "purpose": "",
+      "alt": "NaturalReader",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "naturalreader-premium",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-chars.svg",
+      "subject": "Characters per run",
+      "purpose": "",
+      "alt": "Characters per run",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-chars",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-voices.svg",
+      "subject": "Narrator voices",
+      "purpose": "",
+      "alt": "Narrator voices",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-voices",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-mp3.svg",
+      "subject": "Per-chapter MP3 download",
+      "purpose": "",
+      "alt": "Per-chapter MP3 download",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-mp3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-casting.svg",
+      "subject": "Voice cast per character",
+      "purpose": "",
+      "alt": "Voice cast per character",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-casting",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-m4b.svg",
+      "subject": "Chaptered M4B with chapter markers",
+      "purpose": "",
+      "alt": "Chaptered M4B with chapter markers",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-m4b",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-queue.svg",
+      "subject": "Priority cloud queue",
+      "purpose": "",
+      "alt": "Priority cloud queue",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-queue",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-license.svg",
+      "subject": "Commercial use license",
+      "purpose": "",
+      "alt": "Commercial use license",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-license",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cookie-session.svg",
+      "subject": "Session cookie",
+      "purpose": "",
+      "alt": "Session cookie",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cookie-session",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cookie-payment.svg",
+      "subject": "Payment provider cookies",
+      "purpose": "",
+      "alt": "Payment provider cookies",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cookie-payment",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#0E1626;--surface:#17233A;--text:#E9EDF5;--accent:#D9A441;--accent-deep:#C08F2E;--accent-press:#A87A24;--ink-on-accent:#201703;--secondary:#8FA3BF;--error:#F2A1A1;--edge:#3A4A66;--radius-panel:14px;--radius-control:9px}html{background:var(--background)}body{color:var(--text);font-family:'Figtree',-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.6}h1,h2,h3{font-family:'Gloock',Georgia,serif;font-weight:500;letter-spacing:-0.01em;color:var(--text)}a{color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:2px}::selection{background:var(--accent);color:var(--ink-on-accent)}.btn-primary{background:var(--accent);color:var(--ink-on-accent);border:0;border-radius:var(--radius-control);min-height:48px;font-weight:600;padding:0 24px;cursor:pointer;transition:background .15s}.btn-primary:hover{background:var(--accent-deep)}.btn-primary:active{background:var(--accent-press)}.btn-primary[aria-disabled='true']{opacity:.55;cursor:not-allowed}.btn-primary.is-working{background:var(--accent-deep)}.btn-secondary{background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:var(--radius-control);min-height:48px;padding:0 20px;cursor:pointer}.btn-secondary:hover{background:var(--accent);color:var(--ink-on-accent)}.field{background:var(--surface);color:var(--text);border:1.5px solid var(--edge);border-radius:var(--radius-control);font-size:16px;padding:12px 14px;min-width:0;width:100%}.field:focus-visible{border-color:var(--accent);outline:3px solid var(--accent);outline-offset:1px}select.field{appearance:none;padding-right:40px}select.field + .select-arrow,.tool-card .select-wrap::after{content:'';position:absolute;right:14px;top:50%;width:10px;height:10px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:translateY(-70%) rotate(45deg);pointer-events:none}input[type='range']{accent-color:var(--accent)}.waveform rect{fill:var(--accent)}.waveform .past{opacity:1}.waveform .future{opacity:.35}.waveform .playhead{fill:var(--text)}.tool-card{background:var(--surface);border:2px solid var(--accent);border-radius:var(--radius-panel)}.panel{background:var(--surface);border-radius:var(--radius-panel)}.status-error{color:var(--error)}.num{font-variant-numeric:tabular-nums}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-message",
-    "text-to-audiobook-preview"
+    "executableCapabilityIds": [
+      "contact-message",
+      "text-to-audiobook-preview"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Spectral:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Spectral:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Free preview",
-        "href": "/"
-      },
-      {
-        "label": "Plans and prices",
-        "href": "/pricing/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Legal",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Free preview",
+          "href": "/"
+        },
+        {
+          "label": "Plans and prices",
+          "href": "/pricing/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "AI Audio Book is an independent site run by its owner, with no affiliation with the audiobook stores or voice services named on these pages. Free previews are generated on your own device; nothing is uploaded.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
     ]
   }
-],
-  "footerNote": "AI Audio Book is an independent site run by its owner, with no affiliation with the audiobook stores or voice services named on these pages. Free previews are generated on your own device; nothing is uploaded."
 }
