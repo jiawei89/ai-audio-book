@@ -37,15 +37,10 @@ declare global {
 export function SiteAnalytics() {
   useEffect(() => {
     if (!analyticsTags) return;
-    const siteUrl = process.env.NEXT_PUBLIC_SITE_URL;
-    if (!siteUrl) return; // preview and local builds carry no NEXT_PUBLIC_SITE_URL
-    let productionOrigin: string;
-    try {
-      productionOrigin = new URL(siteUrl).origin;
-    } catch {
-      return;
-    }
-    if (location.origin !== productionOrigin) return; // same build on another host loads nothing
+    // The owner's tags load on the production build only (NEXT_PUBLIC_BUILD_ENV
+    // is set to production by the production compile). Preview and local
+    // builds load nothing, on any host.
+    if (process.env.NEXT_PUBLIC_BUILD_ENV !== "production") return;
 
     const append = (src: string, attrs: Record<string, string> = {}) => {
       const script = document.createElement("script");
