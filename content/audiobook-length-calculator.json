@@ -1,0 +1,113 @@
+{
+  "title": "Audiobook Length Calculator — Hours From Word Count",
+  "description": "Estimate your audiobook's finished length from word count at 150–160 words per minute, see MP3 file sizes at 64 and 128 kbps, and plan your chapter splits.",
+  "h1": "Audiobook Length Calculator",
+  "heroText": "Type your word count and see the finished audiobook length in hours at typical narration pace, with the MP3 file size at common bitrates.",
+  "ctas": [
+    {
+      "label": "Narrate my text now",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-the-estimate-works",
+      "title": "How the estimate works",
+      "table": {
+        "caption": "Finished hours at typical narration rates",
+        "columns": [
+          "Narration pace",
+          "Words per finished hour",
+          "50,000 words takes"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "150 wpm — deliberate, dense nonfiction",
+              "9,000",
+              "≈ 5 hr 34 min"
+            ]
+          },
+          {
+            "cells": [
+              "155 wpm — typical pace",
+              "9,300",
+              "≈ 5 hr 23 min"
+            ]
+          },
+          {
+            "cells": [
+              "160 wpm — brisk, light fiction",
+              "9,600",
+              "≈ 5 hr 13 min"
+            ]
+          }
+        ]
+      },
+      "body": "Audiobook length is word count divided by narration speed. Narrators reading for ACX and similar distribution platforms typically read at about 150–160 words per minute, so one finished hour of audiobook holds roughly 9,000–9,600 words — about 9,300 at the typical pace. Divide your manuscript's word count by the rate and you have the raw narration time, before chapter pauses."
+    },
+    {
+      "id": "chapters-and-pauses",
+      "title": "Why chapters and pauses add length",
+      "body": "The raw math counts spoken words only. Real audiobooks run longer: each chapter file opens and closes with a short pause of clean room tone, which distributors such as ACX require, and narrators pause between scenes and chapters the way a reader turns a page. On a book of 20–40 chapters those pauses add minutes of finished audio. When you plan your splits, cut where the story breathes — scene breaks, time jumps, a change of point of view — rather than at a fixed word count. Listeners use chapter marks to resume, so a chapter that ends on a natural pause is worth more than chapters of exactly equal length."
+    },
+    {
+      "id": "file-size",
+      "title": "How big the audio files are",
+      "table": {
+        "caption": "MP3 size per finished hour",
+        "columns": [
+          "Format",
+          "Size per finished hour",
+          "10-hour book"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "64 kbps mono MP3",
+              "28.8 MB",
+              "≈ 288 MB"
+            ]
+          },
+          {
+            "cells": [
+              "128 kbps MP3",
+              "57.6 MB",
+              "≈ 576 MB"
+            ]
+          }
+        ]
+      },
+      "body": "File size follows from length, not from your manuscript. MP3 size is bitrate times time: at 64 kilobits per second one finished hour is 64,000 bits × 3,600 seconds ÷ 8 = 28.8 MB, and at 128 kbps it is 57.6 MB. A 10-hour book is therefore about 288 MB at 64 kbps mono — the format ACX accepts for distribution — and about 576 MB at 128 kbps."
+    },
+    {
+      "id": "estimate-vs-tool",
+      "title": "From an estimate to the actual narration",
+      "body": "This calculator gives the number a producer would quote you. The [AI audio book tool](/#tool) on this site gives you the sound: paste your text and hear it narrated in your browser, free, on your own device — nothing uploads. Listen to a passage, then compare its pacing with the rate you set here; if your narrator reads briskly, the finished book comes in under the estimate. Whole-chapter and whole-book narration in the cloud, with downloadable MP3 chapters and full-book M4B on the Studio plan, is on [the pricing page](/pricing/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long is a 50,000-word audiobook?",
+      "answer": "About 5 hours 23 minutes at the typical 155 words per minute — between roughly 5 hours 13 minutes and 5 hours 34 minutes across the usual 150–160 wpm range, before any chapter pauses."
+    },
+    {
+      "question": "How many words make one finished hour?",
+      "answer": "Roughly 9,000–9,600 words, because narrators read at 150–160 words per minute. The 9,300 words per finished hour figure many producers quote is the 155 wpm midpoint."
+    },
+    {
+      "question": "Which words per minute should I use?",
+      "answer": "Start at 155, the middle of the typical range. Use 150 for dense nonfiction or a deliberately slow read, 160 for brisk commercial fiction. If you already have a narration sample, time it and divide the words by the minutes."
+    },
+    {
+      "question": "How accurate is the estimate?",
+      "answer": "The word-count math is exact; real books add chapter pauses and the narrator's own pacing, so finished hours usually land slightly above the raw figure. Treat the estimate as a producer would: a planning number, not a stopwatch."
+    },
+    {
+      "question": "How big will my audiobook files be?",
+      "answer": "28.8 MB per finished hour at 64 kbps mono MP3, or 57.6 MB per hour at 128 kbps. A 10-hour book is about 288 MB or 576 MB respectively."
+    }
+  ],
+  "schema": null
+}

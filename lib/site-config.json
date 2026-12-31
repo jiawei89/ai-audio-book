@@ -45,6 +45,34 @@
       "lastModified": "2026-12-30"
     },
     {
+      "path": "/guides/audiobook-length-calculator/",
+      "contentKey": "audiobook-length-calculator",
+      "title": "Audiobook Length Calculator — Hours From Word Count",
+      "description": "Estimate your audiobook's finished length from word count at 150–160 words per minute, see MP3 file sizes at 64 and 128 kbps, and plan your chapter splits.",
+      "index": true,
+      "canonical": "/guides/audiobook-length-calculator/",
+      "navLabel": "Audiobook length calculator",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/guides/audiobook-length-calculator/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "empty",
+        "ready"
+      ],
+      "requiredActions": [
+        "enter_word_count",
+        "read_estimate",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-30"
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
@@ -1122,6 +1150,10 @@
         {
           "label": "Plans and prices",
           "href": "/pricing/"
+        },
+        {
+          "label": "Audiobook length calculator",
+          "href": "/guides/audiobook-length-calculator/"
         }
       ]
     },
