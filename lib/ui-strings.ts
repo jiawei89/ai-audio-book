@@ -86,6 +86,7 @@ const primary = {
   tableCheckedPrefix: "Last checked",
 
   comingSoonFlag: "Planned — not for sale yet",
+  studioComingNote: "Second tier to open — Pro customers hear about it first.",
   freeBadge: "Free today",
   footerShipsite: "Site built and hosted on ShipSite",
 } satisfies Record<string, string>;

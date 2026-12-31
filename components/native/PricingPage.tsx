@@ -89,7 +89,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                 </article>
 
                 <article className="plan">
-                  <span className="plan-flag">{strings.comingSoonFlag}</span>
+                  <span className="plan-flag">{strings.studioComingNote}</span>
                   <h3 className="plan-name">Studio</h3>
                   <div hidden={!yearly}>
                     <p className="plan-price"><span className="plan-fig">$32.50</span><small>/month</small></p>
