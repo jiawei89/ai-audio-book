@@ -1,0 +1,185 @@
+{
+  "title": "AI Audio Book — Turn Text Into an Audiobook, Free",
+  "description": "Paste any text, pick a narrator voice, and hear AI narration right in your browser — a free audiobook generator with no sign-up. Save MP3 chapters and full books on a paid plan.",
+  "h1": "AI Audio Book: Turn Text Into an Audiobook, Free",
+  "heroText": "Paste a passage from your manuscript, pick one of six narrator voices, and press play. Your preview is generated on your own device, so nothing is uploaded and you can try as many passages as you like — no account, no watermark.",
+  "ctas": [
+    {
+      "label": "Narrate my text now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, and the whole thing runs while you watch. Your text never leaves your device.",
+      "steps": [
+        {
+          "title": "Paste your text",
+          "body": "Drop in a passage up to 12,000 characters — a scene, a chapter draft, a product page. Chapter headings and dialogue marks are read as written."
+        },
+        {
+          "title": "Pick a narrator voice",
+          "body": "Six narrator voices, from a warm storyteller to a crisp newsreader. Switch voices and the same text is read again in seconds."
+        },
+        {
+          "title": "Press play and listen",
+          "body": "The ai narration plays immediately in your browser. Judge pacing, tone and character fit before you spend anything or upload anything."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What the free preview does and doesn't do",
+      "body": "The preview is the whole free product, and it has honest edges.",
+      "items": [
+        {
+          "title": "12,000 characters per run",
+          "body": "Longer chapters need a paid plan, which narrates whole chapters in one go in the cloud."
+        },
+        {
+          "title": "Preview, not a file",
+          "body": "Free previews play in your browser. Saving MP3 chapter files is part of the paid plans."
+        },
+        {
+          "title": "Runs on your device",
+          "body": "Your file is never uploaded. The preview needs a recent browser — Chrome, Edge or Safari — and a few seconds to prepare the voice."
+        },
+        {
+          "title": "Six voices free",
+          "body": "Paid plans unlock 24 narrator voices, including different voices cast per character."
+        }
+      ]
+    },
+    {
+      "id": "why-free",
+      "title": "Why the preview is free",
+      "body": "Other services show you their quality only after you upload or pay. Here the test costs nothing, because the free audiobook generator runs on your machine. When you are ready for whole-book delivery — chaptered files, M4B with chapter markers, a commercial use license for store release — the paid plans turn the same preview into an ai audiobook you can sell, in the cloud.",
+      "table": {
+        "caption": "What comparable paid services charge, as shown on their own pages (read 30 Dec 2026)",
+        "columns": [
+          "Service",
+          "Entry price",
+          "What it buys"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Book2Speech",
+              "$14.99/month Premium",
+              "15 hours of premium voices per month"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "book2speech-premium",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://www.book2speech.com/"
+          },
+          {
+            "cells": [
+              "ElevenLabs",
+              "about $9.90 per audio hour",
+              "AI narration by audio time"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "elevenlabs-hourly",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://elevenlabs.io/"
+          },
+          {
+            "cells": [
+              "NaturalReader",
+              "$9.99/month or $59.88/year",
+              "monthly character allowance; commercial rights on a higher tier"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "naturalreader-premium",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://www.naturalreaders.com/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "closing",
+      "title": "Start with one passage",
+      "body": "Pick a scene from your manuscript and hear it narrated before you decide anything.",
+      "items": [
+        {
+          "title": "Try the free preview",
+          "body": "Scroll up, paste your text, and press play — no account needed."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this really a free audiobook generator?",
+      "answer": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. You can preview as often as you like and download the preview as a WAV file. Whole-book production and a commercial license come with the paid plans."
+    },
+    {
+      "question": "Can I do an epub to audiobook conversion?",
+      "answer": "Not by uploading the file yet. Open the EPUB in your reader, copy a chapter's text, and paste it here — it is narrated like any other text. [See plans and prices](/pricing/) are the path for whole-book files with chapter markers."
+    },
+    {
+      "question": "Can I use the audio commercially?",
+      "answer": "The paid Pro and Studio plans include a commercial license, so audiobooks you narrate there can be sold. Free browser previews are for checking voices and pacing, not for release."
+    },
+    {
+      "question": "What is an M4B, and do I need one?",
+      "answer": "An M4B is the audiobook file format stores such as Audible accept, and it keeps chapter markers so listeners jump between chapters. Studio plans export your finished book as a chaptered M4B."
+    },
+    {
+      "question": "Does my text get uploaded anywhere?",
+      "answer": "Free previews are generated on your own device, so that text is never uploaded. When you buy a plan, cloud narration sends your text to the site's server to produce the finished files."
+    },
+    {
+      "question": "Who runs AI Audio Book?",
+      "answer": "An independent site run by its owner. There is no publisher behind it and no affiliation with the audiobook stores or voice services named on these pages."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Audio Book",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "description": "Turn text into an audiobook: free in-browser AI narration preview, paid cloud plans for chaptered MP3 and M4B export.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this really a free audiobook generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Paste text, pick a voice, and listen — the preview runs in your browser, needs no sign-up, and leaves no watermark. You can preview as often as you like and download the preview as a WAV file. Whole-book production and a commercial license come with the paid plans."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does my text get uploaded anywhere?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free previews are generated on your own device, so that text is never uploaded. When you buy a plan, cloud narration sends your text to the site's server to produce the finished files."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

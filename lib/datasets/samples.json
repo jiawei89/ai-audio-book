@@ -1,0 +1,343 @@
+{
+ "collection": "samples",
+ "observedAt": "2026-12-30T15:27:48.917Z",
+ "recordCount": 41,
+ "records": [
+  {
+   "name": "in A100 80GB GPU hours",
+   "fields": {
+    "v0-19": "500",
+    "v1-0": "500",
+    "total": "1000"
+   },
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "average hourly rate",
+   "fields": {
+    "v0-19": "$0.80/h",
+    "v1-0": "$1.20/h",
+    "total": "$1/h"
+   },
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "in USD",
+   "fields": {
+    "v0-19": "$400",
+    "v1-0": "$600",
+    "total": "$1000"
+   },
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "Releases",
+   "fields": {
+    "model": "v1.0",
+    "model-2": "v0.19",
+    "published": "2025 Jan 27",
+    "published-2": "2024 Dec 25",
+    "training-data": "Few hundred hrs",
+    "training-data-2": "<100 hrs",
+    "langs-voices": "8 & 54",
+    "langs-voices-2": "1 & 10",
+    "sha256": "496dba11",
+    "sha256-2": "3b0c392f"
+   },
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "Creative Commons Attribution",
+   "fields": {
+    "audio-data": "Koniwa tnc",
+    "audio-data-2": "SIWIS",
+    "duration-used": "<1h",
+    "duration-used-2": "<11h",
+    "license": "CC BY 3.0",
+    "license-2": "CC BY 4.0",
+    "added-to-training-set-after": "v0.19 / 22 Nov 2024"
+   },
+   "sourceUrl": "https://huggingface.co/hexgrad/Kokoro-82M"
+  },
+  {
+   "name": "af_heart",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_alloy",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_aoede",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_bella",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_jessica",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_kore",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_nicole",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_nova",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_river",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_sarah",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "af_sky",
+   "fields": {
+    "nationality": "American",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_adam",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_echo",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_eric",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_fenrir",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_liam",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_michael",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_onyx",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_puck",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "am_santa",
+   "fields": {
+    "nationality": "American",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bf_alice",
+   "fields": {
+    "nationality": "British",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bf_emma",
+   "fields": {
+    "nationality": "British",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bf_isabella",
+   "fields": {
+    "nationality": "British",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bf_lily",
+   "fields": {
+    "nationality": "British",
+    "gender": "Female"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bm_daniel",
+   "fields": {
+    "nationality": "British",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bm_fable",
+   "fields": {
+    "nationality": "British",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bm_george",
+   "fields": {
+    "nationality": "British",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "bm_lewis",
+   "fields": {
+    "nationality": "British",
+    "gender": "Male"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model.onnx (fp32)",
+   "fields": {
+    "size-mb": "326"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_fp16.onnx (fp16)",
+   "fields": {
+    "size-mb": "163"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_quantized.onnx (8-bit)",
+   "fields": {
+    "size-mb": "92.4"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_q8f16.onnx (Mixed precision)",
+   "fields": {
+    "size-mb": "86"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_uint8.onnx (8-bit & mixed precision)",
+   "fields": {
+    "size-mb": "177"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_uint8f16.onnx (Mixed precision)",
+   "fields": {
+    "size-mb": "114"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_q4.onnx (4-bit matmul)",
+   "fields": {
+    "size-mb": "305"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  },
+  {
+   "name": "model_q4f16.onnx (4-bit matmul & fp16 weights)",
+   "fields": {
+    "size-mb": "154"
+   },
+   "sourceUrl": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX"
+  }
+ ]
+}

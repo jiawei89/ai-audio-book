@@ -1,0 +1,17 @@
+{
+  "available": [
+    "/images/entities/book2speech-premium.svg",
+    "/images/entities/elevenlabs-hourly.svg",
+    "/images/entities/naturalreader-premium.svg",
+    "/images/entities/cmp-chars.svg",
+    "/images/entities/cmp-voices.svg",
+    "/images/entities/cmp-mp3.svg",
+    "/images/entities/cmp-casting.svg",
+    "/images/entities/cmp-m4b.svg",
+    "/images/entities/cmp-queue.svg",
+    "/images/entities/cmp-license.svg",
+    "/images/entities/cookie-session.svg",
+    "/images/entities/cookie-payment.svg"
+  ],
+  "missing": []
+}

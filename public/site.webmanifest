@@ -1,0 +1,16 @@
+{
+  "name": "AI Audio Book",
+  "short_name": "AI Audio Book",
+  "description": "Paste your text and hear AI narration instantly in your browser. No sign-up, nothing to install. Turn your manuscript into a chaptered audiobook you can export.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0e2a2f",
+  "theme_color": "#0e2a2f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
+  "description": "Preview free in your browser forever. Pro is $12 a month for 90 cloud audio minutes; Studio is $39 a month for whole-book M4B. First month of Pro is $5 for new customers.",
+  "h1": "AI Audio Book pricing",
+  "heroText": "The free preview stays free. Plans pay for what your device cannot do: whole chapters narrated in the cloud, saved files, and store-ready delivery.",
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "For self-publishing authors deciding how much narration to buy. Every paid plan includes a commercial license for the audiobooks you narrate, and you can cancel any month.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "Paste, pick a voice, and hear your text narrated in your browser. No sign-up, no watermark, previews as often as you like. 12,000 characters per run, 6 narrator voices."
+        },
+        {
+          "title": "Pro — $5 for your first month, then $12/month",
+          "body": "Narrate whole chapters in one go: 90 cloud audio minutes a month (about 1.5 finished hours), per-chapter MP3 downloads, 24 narrator voices, commercial license."
+        },
+        {
+          "title": "Pro yearly — $10/month, billed $120 yearly",
+          "body": "Same Pro entitlements, save 17% against paying monthly. Suited to authors working through a book across several months."
+        },
+        {
+          "title": "Studio — $39/month",
+          "body": "A full book narrated, chaptered and exported: 400 cloud audio minutes a month (about 6.5 finished hours), voice cast per character, chaptered M4B export for audiobook stores, priority cloud queue, commercial license."
+        },
+        {
+          "title": "Studio yearly — $32.50/month, billed $390 yearly",
+          "body": "Same Studio entitlements, save 17%. For authors delivering books to stores on a steady schedule."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One row per difference that decides it.",
+      "table": {
+        "caption": "Plan differences",
+        "columns": [
+          "Feature",
+          "Free",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Characters per run",
+              "12,000",
+              "50,000"
+            ],
+            "status": "working",
+            "recordKey": "cmp-chars",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Narrator voices",
+              "6",
+              "24"
+            ],
+            "status": "working",
+            "recordKey": "cmp-voices",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Per-chapter MP3 download",
+              "—",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "cmp-mp3",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Voice cast per character",
+              "—",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "cmp-casting",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Chaptered M4B with chapter markers",
+              "—",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "cmp-m4b",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Priority cloud queue",
+              "—",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "cmp-queue",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          },
+          {
+            "cells": [
+              "Commercial use license",
+              "—",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "cmp-license",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/pricing/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Questions about paying, cancelling and refunds, answered briefly.",
+      "items": [
+        {
+          "title": "When do cloud audio minutes reset?",
+          "body": "Monthly subscription minutes reset at the start of each billing cycle. Unused minutes do not carry over."
+        },
+        {
+          "title": "Can I cancel?",
+          "body": "Yes, any month. Cancelling stops the next charge, and your plan stays active until the end of the period you already paid for."
+        },
+        {
+          "title": "What is the refund policy?",
+          "body": "A 30-day money-back promise: if you have used 20% or less of your allowance, write to us through the contact page and the month is refunded. Details are on the [refund policy page](/refund/)."
+        },
+        {
+          "title": "How does the $5 first month work?",
+          "body": "Your first Pro month costs $5, then $12 a month from the second. The offer is for new customers only and you can cancel before it renews."
+        },
+        {
+          "title": "What happens when my minutes run out?",
+          "body": "Cloud narration pauses and the page tells you plainly. You can wait for the next cycle, move up a plan, or keep previewing on your device for free — the free path always still works."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "AI Audio Book",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "12.00",
+            "priceCurrency": "USD",
+            "description": "90 cloud audio minutes a month, per-chapter MP3, commercial license"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "120.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "39.00",
+            "priceCurrency": "USD",
+            "description": "400 cloud audio minutes, M4B export, commercial license"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio yearly",
+            "price": "390.00",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the refund policy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A 30-day money-back promise: if you have used 20% or less of your allowance, the month is refunded. Details are on the refund policy page."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

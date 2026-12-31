@@ -1,0 +1,95 @@
+{
+  "title": "Terms of Service — AI Audio Book",
+  "description": "The terms for using AI Audio Book: the free in-browser audiobook generator, paid cloud audio minutes, what you may generate, and how billing works.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover both ways to use the site: the free audiobook generator that runs in your browser and the paid cloud audio minutes. By using the site you accept them.",
+  "ctas": [
+    {
+      "label": "See plan details",
+      "href": "/pricing/",
+      "primary": true
+    },
+    {
+      "label": "Back to the tool",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "service",
+      "title": "What the service is",
+      "body": "AI Audio Book turns written text into spoken audio. The free tool synthesizes speech in your browser from a passage you paste and a narrator voice you pick. Paid plans add cloud audio minutes for batch generation of long texts, with chapter splits, character voices and M4B export for the finished audiobook.",
+      "items": [
+        {
+          "title": "Free use",
+          "body": "Runs on your own device, with no sign-in and no usage count. The audio you make is yours to use."
+        },
+        {
+          "title": "Paid cloud audio minutes",
+          "body": "Sold in monthly allowances on the plans listed on the pricing page. A minute generates roughly its length in finished audio; unused minutes expire at the end of each month's cycle."
+        },
+        {
+          "title": "Output rights",
+          "body": "You own the audio you generate from text you have the right to use, for personal or commercial use."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use",
+      "title": "What you may not do",
+      "body": "You may submit only text you have the right to use, and you may not use the service to create audio from material you do not hold the rights to, to impersonate a real person's voice, or to generate content that is unlawful where you live. We may suspend access to the paid plans for misuse.",
+      "items": [
+        {
+          "title": "Copyrighted texts",
+          "body": "Do not feed in books or other texts you do not hold rights to. Free samples for testing should be your own writing or public-domain text."
+        },
+        {
+          "title": "No resale of the service",
+          "body": "You may not resell cloud audio minutes or repackage the service as your own product without a separate agreement."
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Billing and cancellation",
+      "body": "Paid plans are billed in advance through our payment provider, at the prices shown on the pricing page at the time of purchase. Subscriptions renew each month or year until cancelled, and cancelling stops future charges while your current paid period runs out. Refunds follow the policy on the refund page.",
+      "items": [
+        {
+          "title": "Price changes",
+          "body": "If we change a plan's price, the change applies from your next billing date, and we show the new price on the pricing page before then."
+        }
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "title": "Availability and liability",
+      "body": "The service is provided as is. We aim to keep the free tool working in current desktop and mobile browsers, but we do not promise uninterrupted availability, and we are not liable for indirect losses arising from your use of the site or its output. Nothing here limits liability that cannot be limited by law.",
+      "items": [
+        {
+          "title": "Changes to the service",
+          "body": "We may adjust how the tool works as browsers and models change. If a paid entitlement changes materially, the change applies from your next billing date and you may cancel before it."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Who owns the audio I generate?",
+      "answer": "You do. Audio made from text you have the right to use is yours for personal or commercial use, on the free tool and the paid plans alike. You are responsible for having the rights to the text you submit."
+    },
+    {
+      "question": "Can I use the free tool commercially?",
+      "answer": "Yes. The free tool's output is yours on the same terms as the paid output; what the paid plans add is batch length, chapter handling, M4B format export and the cloud audio minutes, not different rights."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Audio Book"
+    }
+  }
+}

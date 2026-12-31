@@ -1,0 +1,73 @@
+{
+  "title": "Cookie Policy — AI Audio Book",
+  "description": "AI Audio Book uses only the cookies needed to keep the tool working and to run payments. No advertising or cross-site tracking cookies.",
+  "h1": "Cookie Policy",
+  "heroText": "This site sets as few cookies as it can: some keep the tool working, and payments need one or two to function. Nothing here follows you around the web.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-we-use",
+      "title": "Cookies this site sets",
+      "body": "The free tool stores your preferences, such as the narrator voice you last picked, in your browser's local storage, not in cookies. The cookies below are the only ones the site itself sets.",
+      "table": {
+        "caption": "Cookies set by this site",
+        "columns": [
+          "Cookie",
+          "Purpose",
+          "Duration"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Session cookie",
+              "Keeps your checkout and signed-in state working while you pay",
+              "Until you close your browser"
+            ],
+            "status": "working",
+            "recordKey": "cookie-session",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/cookies/"
+          },
+          {
+            "cells": [
+              "Payment provider cookies",
+              "Fraud prevention during checkout, set by the payment provider",
+              "Set by the provider"
+            ],
+            "status": "working",
+            "recordKey": "cookie-payment",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://site.example/cookies/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Controlling cookies",
+      "body": "You can clear cookies and local storage in your browser settings at any time. The free tool keeps working without cookies; only checkout needs the payment provider's own ones. To ask anything about this, use the form on the contact page."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do you use advertising or tracking cookies?",
+      "answer": "No. This site sets no advertising cookies and takes part in no cross-site tracking networks. The only cookies are a session cookie for checkout and the payment provider's own fraud-prevention cookies."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "AI Audio Book"
+    }
+  }
+}
