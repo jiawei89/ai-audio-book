@@ -24,7 +24,7 @@ type AnalyticsTags = {
 const analyticsTags = (siteConfig as { analyticsTags?: AnalyticsTags }).analyticsTags;
 
 type ClarityFn = ((...args: unknown[]) => void) & { q?: unknown[] };
-type GtagFn = (...args: IArguments[]) => void;
+type GtagFn = (...args: unknown[]) => void;
 
 declare global {
   interface Window {
@@ -57,11 +57,13 @@ export function SiteAnalytics() {
 
     if (analyticsTags.ga4) {
       window.dataLayer = window.dataLayer || [];
-      window.gtag = function gtag() {
+      // Variadic signature for the callers, but the queue receives the real
+      // `arguments` object (gtag.js ignores a rest-parameter array).
+      window.gtag = function gtag(..._args: unknown[]) {
         window.dataLayer?.push(arguments);
       } as GtagFn;
-      window.gtag("js" as unknown as IArguments, new Date());
-      window.gtag("config" as unknown as IArguments, analyticsTags.ga4);
+      window.gtag("js", new Date());
+      window.gtag("config", analyticsTags.ga4);
       append(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(analyticsTags.ga4)}`);
     }
 
