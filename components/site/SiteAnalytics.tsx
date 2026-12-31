@@ -66,10 +66,9 @@ export function SiteAnalytics() {
       const w = window as Window & { clarity?: ClarityFn };
       w.clarity =
         w.clarity ||
-        function clarity(...args: unknown[]) {
-          (w.clarity!.q = w.clarity!.q || []).push(args);
+        function clarity() {
+          (w.clarity!.q = w.clarity!.q || []).push(arguments);
         };
-      w.clarity("set", "project_id", analyticsTags.clarity);
       append("https://www.clarity.ms/tag/" + encodeURIComponent(analyticsTags.clarity));
     }
 
