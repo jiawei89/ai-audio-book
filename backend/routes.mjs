@@ -78,11 +78,33 @@ async function handleContact(request, env) {
 
 const EVENT_NAME = /^[a-z][a-z0-9_]{0,39}$/;
 
+// Written only by the Worker's own settlement code (never by this route):
+// purchase/refund on verified payment events, checkout_started after a
+// checkout session is created, paid_task after a verified server task.
+const SERVER_ONLY_EVENTS = new Set([
+  "checkout_started",
+  "checkout_completed",
+  "purchase",
+  "refund",
+  "paid_task",
+  "checkout_expired",
+  "payment_failed",
+]);
+
+// Page events (accepted by this route) never use the server settlement's
+// evs_ id: evs_ + 16 lower hex is reserved for server-written events
+// (checkout_started after creation, verified purchase/refund, paid_task).
+function newPageEventId() {
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  return Array.from(bytes, (n) => n.toString(16).padStart(2, "0")).join("");
+}
+
 async function handleEvents(request, env) {
   const body = await readJson(request, 8 * 1024);
   if (!body || typeof body !== "object") return json({ error: "invalid_body" }, 400);
   const name = String(body.name ?? "");
   if (!EVENT_NAME.test(name)) return json({ error: "invalid_name" }, 400);
+  if (SERVER_ONLY_EVENTS.has(name)) return json({ error: "server_only_event" }, 400);
   const path = typeof body.path === "string" ? body.path.slice(0, 200) : null;
   let props = null;
   if (body.props && typeof body.props === "object") {
@@ -91,8 +113,8 @@ async function handleEvents(request, env) {
   }
   const sid = typeof body.sid === "string" && body.sid.length <= 64 ? body.sid : null; // aggregate mode: stays null
   try {
-    await db(env).prepare("INSERT INTO shipsite_events (ts_ms, name, path, props, sid) VALUES (?,?,?,?,?)")
-      .bind(Date.now(), name, path, props, sid).run();
+    await db(env).prepare("INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?,?,?,?,?,?)")
+      .bind(newPageEventId(), name, path, props, new Date().toISOString(), sid).run();
   } catch (error) {
     console.error("event_store_failed:", error?.message ?? error);
     return new Response(null, { status: 202 }); // never break a page over analytics

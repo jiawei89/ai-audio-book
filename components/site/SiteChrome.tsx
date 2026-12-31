@@ -12,6 +12,7 @@ import { useEffect, useState } from "react";
 import type { SiteConfig } from "@/lib/site-config";
 import type { UiStrings } from "@/lib/ui-strings";
 import { SiteEvents } from "@/components/SiteEvents";
+import { SiteAnalytics } from "@/components/site/SiteAnalytics";
 
 export function BrandMark({ size = 30 }: { size?: number }) {
   return (
@@ -128,6 +129,7 @@ export function SiteFooter({ config, strings }: { config: SiteConfig; strings: U
           <a href="https://shipsite.ai/" rel="noopener noreferrer">{strings.footerShipsite}</a>
         </div>
         <SiteEvents />
+        <SiteAnalytics />
       </div>
     </footer>
   );
