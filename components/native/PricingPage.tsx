@@ -68,7 +68,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                   <a className="btn-primary plan-cta" href="/#tool">{strings.planFreeCta}</a>
                 </article>
 
-                <article className="plan plan--lead">
+                <article className="plan plan--lead" data-shipsite-paywall data-shipsite-moment="page" data-shipsite-offer="pro">
                   <span className="plan-flag">{strings.comingSoonFlag}</span>
                   <h3 className="plan-name">Pro</h3>
                   <div hidden={!yearly}>
@@ -88,7 +88,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                   <a className="btn-secondary plan-ask" href="/contact/">{strings.planAsk}</a>
                 </article>
 
-                <article className="plan">
+                <article className="plan" data-shipsite-paywall data-shipsite-moment="page" data-shipsite-offer="studio">
                   <span className="plan-flag">{strings.studioComingNote}</span>
                   <h3 className="plan-name">Studio</h3>
                   <div hidden={!yearly}>

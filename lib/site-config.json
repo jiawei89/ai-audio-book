@@ -1189,6 +1189,7 @@
     }
   ],
   "footerNote": "AI Audio Book is an independent site run by its owner, with no affiliation with the audiobook stores or voice services named on these pages. Free previews are generated on your own device; nothing is uploaded.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1196,7 +1197,6 @@
       "google_sign_in"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-18414YR9SR"
   },
