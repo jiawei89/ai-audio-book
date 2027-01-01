@@ -1,0 +1,80 @@
+{
+  "title": "EPUB to Audiobook — Convert an EPUB With AI Narration",
+  "description": "Turn a DRM-free EPUB into an audiobook with AI narration: copy a chapter, paste it into the free in-browser preview, and hear it read aloud. Nothing uploads.",
+  "h1": "EPUB to Audiobook Converter",
+  "heroText": "Convert an EPUB file into an audiobook with AI narration: copy a chapter out of the file, paste it into the free browser preview, and hear it read aloud.",
+  "ctas": [
+    {
+      "label": "Narrate my chapter free",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "from-file-to-text",
+      "title": "From EPUB file to narrated text",
+      "body": "An EPUB is a book packaged as web pages, so its words are already text. Open your DRM-free EPUB in any desktop reader or editor, such as Calibre or Sigil, and copy the chapter you want to hear. Then paste it into the [free preview tool](/#tool): the narration is synthesized on your own device with AI voices, so nothing uploads and there is no sign-up. The preview takes a passage at a time, up to 12,000 characters, a comfortable chapter length; narrate a long book one chapter per pass and play the results back in order."
+    },
+    {
+      "id": "length-and-size",
+      "title": "What your EPUB becomes as audio",
+      "table": {
+        "caption": "Finished length and MP3 size at the typical 155 wpm narration pace",
+        "columns": [
+          "EPUB word count",
+          "Finished length",
+          "64 kbps mono MP3"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "50,000 words",
+              "≈ 5 hr 23 min",
+              "≈ 155 MB"
+            ]
+          },
+          {
+            "cells": [
+              "80,000 words",
+              "≈ 8 hr 36 min",
+              "≈ 248 MB"
+            ]
+          },
+          {
+            "cells": [
+              "100,000 words",
+              "≈ 10 hr 45 min",
+              "≈ 310 MB"
+            ]
+          }
+        ]
+      },
+      "body": "Audiobook length follows from word count, not from the EPUB's file size: narrators read at about 155 words per minute, so 50,000 words is roughly 5 hours 23 minutes of finished audio. Divide your book's word count by 155 to plan listening time, and budget about 28.8 MB of MP3 per finished hour at the 64 kbps mono rate audiobook distributors accept. The [audiobook length calculator](/guides/audiobook-length-calculator/) does this math for any word count, including chapter pauses."
+    },
+    {
+      "id": "chapter-splits",
+      "title": "Split the book by chapter before you narrate",
+      "body": "EPUB chapters are marked inside the file, so keep those breaks: paste and narrate one chapter at a time, and listeners get natural resume points instead of one long stream. When a chapter runs very long, cut at scene breaks instead, and aim to keep each narrated passage in the 20 to 40 minute listening range so every result stays easy to revisit. If your copy loses the chapter headings, re-add them before narrating so you can name each result as you go."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can this site convert an EPUB file directly?",
+      "answer": "Not yet. Today you copy the chapter text out of your EPUB and paste it into the free preview, which narrates it in your browser with AI voices. The paste-and-hear step takes moments; whole-file EPUB import is not part of the free preview."
+    },
+    {
+      "question": "Do DRM-protected EPUBs work?",
+      "answer": "No. A DRM-locked EPUB will not let you copy its text, and nothing on this site removes copy protection. Use DRM-free EPUBs, which is what stores sell for most indie and public-domain titles."
+    },
+    {
+      "question": "How long will my EPUB be as an audiobook?",
+      "answer": "Divide the word count by 155 words per minute: 80,000 words is about 8 hours 36 minutes of finished audio, before chapter pauses."
+    },
+    {
+      "question": "What do I get at the end?",
+      "answer": "A narrated audio preview you play right in your browser, generated on your own device. Cloud narration of whole books with downloadable MP3 chapters and a full-book M4B is planned; the plans are listed as coming soon on [the pricing page](/pricing/)."
+    }
+  ],
+  "schema": null
+}

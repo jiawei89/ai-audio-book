@@ -73,6 +73,30 @@
       "lastModified": "2026-12-30"
     },
     {
+      "path": "/epub-to-audiobook-convert-an/",
+      "contentKey": "epub-to-audiobook-convert-an",
+      "title": "EPUB to Audiobook — Convert an EPUB With AI Narration",
+      "description": "Turn a DRM-free EPUB into an audiobook with AI narration: copy a chapter, paste it into the free in-browser preview, and hear it read aloud. Nothing uploads.",
+      "index": true,
+      "canonical": "/epub-to-audiobook-convert-an/",
+      "navLabel": "EPUB to audiobook",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "requiredStates": [
+        "empty",
+        "ready"
+      ],
+      "requiredActions": [
+        "enter_word_count",
+        "read_estimate",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
@@ -1154,6 +1178,10 @@
         {
           "label": "Audiobook length calculator",
           "href": "/guides/audiobook-length-calculator/"
+        },
+        {
+          "label": "EPUB to audiobook",
+          "href": "/epub-to-audiobook-convert-an/"
         }
       ]
     },
