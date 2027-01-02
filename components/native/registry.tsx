@@ -7,6 +7,8 @@ import type { PageContent } from "../../lib/content";
 import HomePage from "./HomePage";
 import AudiobookLengthGuidePage from "./AudiobookLengthGuidePage";
 import EpubToAudiobookPage from "./EpubToAudiobookPage";
+import AiAudiobookNarrationPage from "./AiAudiobookNarrationPage";
+import M4bVsMp3Page from "./M4bVsMp3Page";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import PricingPage from "./PricingPage";
@@ -27,7 +29,9 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/guides/audiobook-length-calculator/": AudiobookLengthGuidePage,
+  "/guides/ai-audiobook-narration/": AiAudiobookNarrationPage,
   "/epub-to-audiobook-convert-an/": EpubToAudiobookPage,
+  "/guides/m4b-vs-mp3/": M4bVsMp3Page,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,
