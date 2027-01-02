@@ -20,5 +20,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: normalizeRoutePath(route.path) === "/" ? "weekly" as const : "monthly" as const,
       priority: normalizeRoutePath(route.path) === "/" ? 0.8 : 0.6,
     })));
-  return [...primary, ...locales];
+  // Standalone guide pages authored as their own native components are
+  // listed here directly; any that later ship in site-config routes are
+  // skipped so the sitemap never lists a URL twice.
+  const extraGuides: MetadataRoute.Sitemap = ["/guides/ai-audiobook-narration/", "/guides/m4b-vs-mp3/"]
+    .filter((path) => !siteConfig.routes.some((route) => route.path === path))
+    .map((path) => ({
+      url: absoluteSiteUrl(path),
+      lastModified: "2027-01-02",
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    }));
+  return [...primary, ...extraGuides, ...locales];
 }
