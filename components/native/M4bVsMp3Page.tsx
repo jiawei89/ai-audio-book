@@ -221,7 +221,7 @@ function GuideTable({ table }: { table: PageTable }) {
 function GuideSection({ section }: { section: PageSection }) {
   return (
     <Section id={section.id} title={section.title} lead={inline(section.body)}>
-      {section.table ? <GuideTable table={table} /> : null}
+      {section.table ? <GuideTable table={section.table} /> : null}
     </Section>
   );
 }
