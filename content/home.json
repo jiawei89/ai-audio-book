@@ -142,6 +142,10 @@
     {
       "question": "Who runs AI Audio Book?",
       "answer": "An independent site run by its owner. There is no publisher behind it and no affiliation with the audiobook stores or voice services named on these pages."
+    },
+    {
+      "question": "How do I pick a narrator voice and judge the narration quality?",
+      "answer": "Narrate a passage of your own text in the free preview above, then follow the [AI audiobook narration guide](/guides/ai-audiobook-narration/) for judging pacing and pronunciation on your own words, preparing chapters, and choosing among the six narrator voices."
     }
   ],
   "schema": {

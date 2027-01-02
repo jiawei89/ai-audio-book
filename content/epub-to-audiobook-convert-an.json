@@ -50,7 +50,7 @@
           }
         ]
       },
-      "body": "Audiobook length follows from word count, not from the EPUB's file size: narrators read at about 155 words per minute, so 50,000 words is roughly 5 hours 23 minutes of finished audio. Divide your book's word count by 155 to plan listening time, and budget about 28.8 MB of MP3 per finished hour at the 64 kbps mono rate audiobook distributors accept. The [audiobook length calculator](/guides/audiobook-length-calculator/) does this math for any word count, including chapter pauses."
+      "body": "Audiobook length follows from word count, not from the EPUB's file size: narrators read at about 155 words per minute, so 50,000 words is roughly 5 hours 23 minutes of finished audio. Divide your book's word count by 155 to plan listening time, and budget about 28.8 MB of MP3 per finished hour at the 64 kbps mono rate audiobook distributors accept. The [audiobook length calculator](/guides/audiobook-length-calculator/) does this math for any word count, including chapter pauses. When the narrated chapters are ready, [M4B vs MP3](/guides/m4b-vs-mp3/) compares the two delivery formats on file size, chapter markers and store acceptance."
     },
     {
       "id": "chapter-splits",

@@ -1,0 +1,183 @@
+{
+  "title": "M4B vs MP3 — Choosing the Delivery Format for Your Finished Audiobook",
+  "description": "M4B vs MP3 for a finished audiobook: file-size math at 64 kbps mono, chapter markers, and store acceptance — with a size estimator you can edit in the browser.",
+  "h1": "M4B vs MP3: choosing the delivery format for your finished audiobook",
+  "heroText": "In the M4B vs MP3 choice, narrate and edit as MP3 chapter files for maximum compatibility, then deliver one chaptered M4B when you want listeners to hold a single audiobook with real chapter marks.",
+  "ctas": [
+    {
+      "label": "Hear my text narrated free",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "m4b-vs-mp3-at-a-glance",
+      "title": "M4B vs MP3 at a glance",
+      "table": {
+        "caption": "M4B vs MP3: what actually differs",
+        "columns": [
+          "Aspect",
+          "MP3 chapter files",
+          "One M4B file"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Packaging",
+              "One bare audio file per chapter",
+              "A single audiobook container"
+            ]
+          },
+          {
+            "cells": [
+              "Chapter marks",
+              "File names and the player's queue",
+              "Chapter titles and timestamps inside the file"
+            ]
+          },
+          {
+            "cells": [
+              "Size at the same bitrate",
+              "Duration × bitrate ÷ 8",
+              "Same audio payload; the container adds kilobytes"
+            ]
+          },
+          {
+            "cells": [
+              "Typical store handling",
+              "Accepted upload for audiobook distributors",
+              "How chaptered stores deliver to listeners"
+            ]
+          },
+          {
+            "cells": [
+              "Best stage",
+              "Production, editing and distributor upload",
+              "Listener delivery, archives and direct sales"
+            ]
+          }
+        ]
+      },
+      "body": "M4B and MP3 carry the same narration; the difference is the packaging. MP3 is a bare audio stream — the one file format every editor, player and upload form understands — and an audiobook built from MP3s is traditionally a folder of chapter files. M4B is the audiobook container: the same kind of audio inside, plus chapter marks, cover art and metadata, all in one file a player treats as a single book. Everything else on this page — file size, chapters, store acceptance — is that packaging difference worked through in detail, with M4B vs MP3 numbers you can check by hand and the estimator above to run them on your own book."
+    },
+    {
+      "id": "what-m4b-and-mp3-are",
+      "title": "What M4B and MP3 actually are",
+      "body": "MP3 (MPEG Audio Layer III) has been around for three decades, and its superpower is universality: every phone, car stereo, editor and web upload form reads it. What it lacks is any idea of a book — no chapters, no cover, no memory of where you stopped. That is why MP3 audiobooks ship as a numbered folder of chapter files whose names sort in playing order. M4B belongs to the MPEG-4 container family (the same family as M4A) and is built for exactly this job: it holds the audio — AAC in most tools, MP3 in some — together with structured chapter marks, artwork and metadata. Because the chapters are inside the file, one M4B behaves like a physical audiobook: the player shows a chapter list, remembers your place, and jumps between chapters without a playlist. That packaging, not audio quality, is the whole M4B vs MP3 question — at the same bitrate a side-by-side listen is far closer than the file names suggest."
+    },
+    {
+      "id": "file-size",
+      "title": "File size: the M4B vs MP3 math",
+      "table": {
+        "caption": "M4B vs MP3 file size by book length at 64 kbps mono (identical in either format)",
+        "columns": [
+          "Book length",
+          "Words at 155 wpm",
+          "Size at 64 kbps mono"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "1 hr",
+              "≈ 9,300 words",
+              "28.8 MB"
+            ]
+          },
+          {
+            "cells": [
+              "≈ 5 hr 23 min",
+              "50,000 words",
+              "≈ 155 MB"
+            ]
+          },
+          {
+            "cells": [
+              "≈ 8 hr 36 min",
+              "80,000 words",
+              "≈ 248 MB"
+            ]
+          },
+          {
+            "cells": [
+              "≈ 10 hr 45 min",
+              "100,000 words",
+              "≈ 310 MB"
+            ]
+          }
+        ]
+      },
+      "body": "File size comes from the audio, not the wrapper: at the same bitrate and length, M4B vs MP3 sizes land within kilobytes of each other, because both containers hold the same encoded bits and a book's chapter marks add only a few kilobytes of metadata. Every estimate reduces to one formula — file size (bytes) = duration (seconds) × bitrate (bits per second) ÷ 8 — where the ÷ 8 converts bits into bytes. Worked example at the 64 kbps mono rate audiobook distributors accept, for a 10-hour book: 10 hr × 3,600 s/hr = 36,000 s; 36,000 s × 64,000 bits/s = 2,304,000,000 bits; 2,304,000,000 ÷ 8 = 288,000,000 bytes = 288 MB, identical as MP3 chapters or one M4B. One finished hour works out to 28.8 MB by the same steps, and the shortcut MB = hours × kbps × 0.45 reproduces both figures (10 × 64 × 0.45 = 288; 1 × 64 × 0.45 = 28.8). Duration is the input you control least: narrators read at about 155 words per minute, so an 80,000-word book runs ≈ 8 hr 36 min and lands near 248 MB at 64 kbps mono — the [audiobook length calculator](/guides/audiobook-length-calculator/) turns any word count into finished hours. The estimator in the tool above applies this exact formula to a length you type; change the hours or the bitrate and the size moves with them, because every M4B vs MP3 size comparison is really a duration table."
+    },
+    {
+      "id": "chapter-markers",
+      "title": "Chapter markers: M4B vs MP3",
+      "body": "Chapters are the other half of the M4B vs MP3 decision, and here the formats genuinely differ. An M4B carries structured chapter marks — a title and a start time for every chapter, artwork if you add it — so a listener sees a chapter list, resumes exactly where they stopped, and skips between chapters inside one file. An MP3 has no chapter facility that players reliably honor: the ID3 chapter frames a few tools can write are ignored by most software and devices, so in practice the M4B vs MP3 chapter question answers itself as one M4B versus many MP3s named in playing order (01-introduction.mp3, 02-the-storm.mp3, and so on). Both arrangements work; they feel different in the earbuds. Plan the boundaries before narrating: cut at scene breaks and time jumps rather than a fixed word count, and keep a short pause of clean room tone at each chapter edge, which distributors require. The [audiobook length calculator](/guides/audiobook-length-calculator/) adds those chapter pauses to a length estimate so the chapter plan matches the finished hours."
+    },
+    {
+      "id": "store-acceptance",
+      "title": "Store acceptance: M4B vs MP3",
+      "body": "Store acceptance is where M4B vs MP3 stops being aesthetic and becomes logistical. On the way in, the 64 kbps mono MP3 is the accepted upload master across the major audiobook distributors — it is the rate this site's guides and size tables are built on, and it keeps a finished 10-hour book near 288 MB. On the way out, storefronts differ: Apple Books sells audiobooks as chaptered M4B files, Audible delivers downloads in its own protected packaging, and stores built on plain MP3 keep the one-file-per-chapter layout. That asymmetry — MP3 in, store-packaged audio out — is the quiet heart of the M4B vs MP3 question for anyone distributing widely: master in 64 kbps mono MP3 chapter files and every distributor can take the upload, while an M4B is the shape to keep for direct sales, client hand-offs and archives. Specifications do change, so confirm your distributor's current requirements before upload, and let the duration math above — not the file extension — decide how much storage a finished book needs."
+    },
+    {
+      "id": "which-format-when",
+      "title": "M4B vs MP3: which format when",
+      "body": "A simple rule covers most projects. During production, stay in MP3: one file per chapter is the easiest thing to re-record, re-order and re-encode, and every tool on your desk opens it. For distribution, upload the 64 kbps mono MP3 chapter masters and let the store do its own packaging on the way to listeners. For direct delivery — selling from your own site, handing a finished book to a client, archiving the final master — wrap the audio as one M4B with chapter marks, so the file you hand over is a book rather than a folder. And when the M4B vs MP3 weighing comes down to storage alone, remember the sizes tie at 28.8 MB per finished hour at 64 kbps mono either way: the choice is about chapters and delivery, never about disk space."
+    },
+    {
+      "id": "bitrate-and-quality",
+      "title": "What 64 kbps mono sounds like in each format",
+      "body": "The delivery standard is audio economy: 64 kilobits per second, mono — the rate stores and distributors settled on because spoken voice needs far less bandwidth than music. At 64 kbps an hour of narration is 28.8 MB, small enough to stream over mobile data and cheap to store at library scale, and voice holds up well there: the spoken word occupies a narrow frequency range, so 64 kbps keeps consonants and sibilance intact where the same rate would audibly smear a symphony. Both formats behave alike at that rate; if an M4B is encoded as AAC rather than MP3, AAC's slightly better efficiency at low bitrates is the one place the M4B vs MP3 pair can sound a touch different, and most listeners never notice it on narration. If your book carries music intros, sound beds or multi-voice drama, test a chapter at 128 kbps — 57.6 MB per finished hour — before committing the whole recording."
+    },
+    {
+      "id": "converting-between-formats",
+      "title": "Converting between M4B and MP3",
+      "body": "The formats are not rivals locked in separate worlds; ordinary tools move audio between them. Going from MP3 chapters to M4B, the usual route is remuxing: a tool such as ffmpeg copies the audio into an MPEG-4 container and a chapter list supplies the mark timestamps, so nothing is re-encoded and the size math above still holds. Going from an M4B back to MP3 means re-encoding whenever the M4B holds AAC, because MP3 is a different codec — a slight loss on top of audio that is already compressed, which is why producers keep the original master instead of round-tripping delivered files. One habit protects both directions of the M4B vs MP3 shuffle: keep the narration master and the chapter list separate from any delivered file, so you can rebuild MP3 chapters, one M4B, or whatever a store asks for next without re-narrating a word."
+    },
+    {
+      "id": "naming-mp3-chapter-files",
+      "title": "Naming MP3 chapter files so they behave",
+      "body": "If a project stays MP3, the chapter list is the file system, so the names carry the structure. Zero-padded numbers keep the sort honest — 01, 02 ... 10 orders correctly where 1, 2 ... 10 does not — and a short title after the number tells listeners what they are choosing in a player queue. Keep one book per folder, avoid spaces and exotic punctuation in file names (dashes and underscores survive every cable and cloud drive), and let the recorded pause at the end of each file supply the breathing room. The same discipline pays off later: a folder that already reads like a table of contents maps one-to-one onto the chapter marks an M4B build or a store upload will want, which is the quiet payoff of making the M4B vs MP3 packaging decision early instead of after ten hours of audio exist."
+    },
+    {
+      "id": "get-the-files",
+      "title": "From narration to M4B and MP3 files",
+      "body": "Hear the narration before you pick the wrapper. The [free browser tool](/#tool) on the [home page](/) reads your text aloud on your own device with AI voices — nothing uploads, no sign-up, and you can audition a chapter at a time — while cloud narration with downloadable MP3 chapters and a full-book M4B is listed on [the pricing page](/pricing/). Coming from an EPUB file? The [EPUB to audiobook guide](/epub-to-audiobook-convert-an/) walks the file-to-narrated-chapters workflow step by step, and the M4B vs MP3 math on this page tells you how much room the finished book will take."
+    }
+  ],
+  "faq": [
+    {
+      "question": "M4B vs MP3: which should I upload to audiobook distributors?",
+      "answer": "MP3 chapter files at the 64 kbps mono rate distributors accept — the master this site's size tables are built on. Keep your own M4B alongside it for direct sales and archives; the store packages the audio on its way to listeners."
+    },
+    {
+      "question": "How big is a 10-hour audiobook in M4B vs MP3?",
+      "answer": "Essentially identical: 36,000 s × 64,000 bits/s ÷ 8 = 288,000,000 bytes = 288 MB, plus a few kilobytes of container overhead. In the M4B vs MP3 size contest, the bitrate and the duration decide everything; the wrapper decides almost nothing."
+    },
+    {
+      "question": "Do chapter markers survive in an MP3 file?",
+      "answer": "Not reliably. The ID3 chapter frames some tools can write are ignored by most players and car stereos, which is why MP3 audiobooks ship as one file per chapter with ordered names. M4B keeps real chapter marks inside a single file."
+    },
+    {
+      "question": "M4B vs MP3: which one keeps my chapter markers?",
+      "answer": "M4B. Its chapter list — titles and start times — travels inside the file and appears in Apple Books and most modern players, while MP3 chapters depend on separate files sorted by name."
+    },
+    {
+      "question": "M4B vs MP3: which plays everywhere, including a car stereo?",
+      "answer": "MP3 is the everywhere format — three decades of players read it, including many car stereos that ignore M4B. Phones and computers handle M4B without fuss, so keeping MP3 chapter copies next to an M4B master covers both worlds."
+    },
+    {
+      "question": "Can I convert MP3 chapters into one M4B later?",
+      "answer": "Yes. Tools such as ffmpeg remux the audio into an MPEG-4 container with a chapter list, without re-encoding, so the result still follows the duration × bitrate ÷ 8 size math. Converting an AAC-based M4B back to MP3 does re-encode and loses a little quality."
+    },
+    {
+      "question": "Does the 155 wpm narration pace change the M4B vs MP3 size math?",
+      "answer": "No — the pace sets the duration and the duration sets the size. An 80,000-word book at 155 wpm runs about 8 hr 36 min, which is about 248 MB at 64 kbps mono in either format."
+    },
+    {
+      "question": "What does this site output — MP3, M4B or both?",
+      "answer": "Today the [free browser tool](/#tool) narrates your text instantly with nothing to download. Downloadable MP3 chapters plus a full-book M4B are part of the planned Studio narration on [the pricing page](/pricing/), and the size math on this page applies to either output."
+    }
+  ],
+  "schema": null
+}
