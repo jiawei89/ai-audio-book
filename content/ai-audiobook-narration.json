@@ -1,0 +1,154 @@
+{
+  "title": "AI Audiobook Narration — Judge Quality, Prepare Chapters, Choose a Voice",
+  "description": "Judge AI audiobook narration on your own text: paste a chapter into the free in-browser preview, hear it read aloud, prepare your chapters, and choose the voice that fits your book.",
+  "h1": "AI Audiobook Narration: judge quality, prepare chapters, choose a voice",
+  "heroText": "Paste a chapter of your own writing into the tool below: hearing AI audiobook narration on your hardest page is the fastest way to judge the read and choose a voice.",
+  "ctas": [
+    {
+      "label": "Narrate my text free",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "judge-on-your-own-text",
+      "title": "Judge AI audiobook narration on your own text",
+      "body": "The fastest way to judge AI audiobook narration is to evaluate your own words instead of someone else's demo. A polished sample proves the engine can sound good; it does not prove the voice handles your dialogue, your recurring names, or your sentence rhythms. Paste a representative passage of 300 to 500 words into the free tool at the top of this page, pick a voice, and press the narrate button. The preview runs entirely in your browser, so nothing uploads and there is no sign-up, and it is the same engine you will find on the [AI audio book home page](/)."
+    },
+    {
+      "id": "listen-twice-like-a-producer",
+      "title": "Listen twice: listener first, producer second",
+      "body": "Listen to the result twice. The first pass is the listener's pass: does the pace hold, and would you still be listening after ten minutes? The second pass is the producer's pass: follow the text and mark every word a human narrator would have pronounced differently, every pause that lands in the wrong place, and every sentence the voice rushes. AI audiobook narration is judged on those details, not on a demo's overall polish, and the tool's waveform and replay make each detail easy to revisit."
+    },
+    {
+      "id": "compare-voices-on-the-same-passage",
+      "title": "Compare two or three voices on the same passage",
+      "body": "Then run the same passage in a second and third voice before you form an opinion. A passage that sounds flat in one voice can sound alive in another, because each voice carries its own pacing habits. Keep the passage identical across voices, because the comparison is only fair when the text does not change. This is one place AI audiobook narration beats a human audition: each extra read costs seconds, not studio hours. Switching voices takes one click in the tool, and each new read replaces the previous result, so the old audio never lingers."
+    },
+    {
+      "id": "what-good-sounds-like",
+      "title": "What good AI audiobook narration sounds like",
+      "body": "Directors judge four details. Pronunciation first: names, place names, and every specialist term your book relies on. Pacing second: finished audiobooks sit near 155 words per minute, so a read that hurries or drags against your own silent reading speed will grate over ten hours. Pauses third: sentence ends should breathe, paragraph breaks should pause longer, and dialogue tags should not glue two speakers into one run-on line. Consistency fourth: the volume and energy of minute thirty must match minute one."
+    },
+    {
+      "id": "the-pass-fail-checklist",
+      "title": "A pass/fail checklist before you commit",
+      "body": "A practical pass/fail checklist for AI audiobook narration: acronyms and numbers come out sensible ('NASA' as a word, years read naturally); questions rise at the end; a chunk boundary never chops a word in half; and nothing about the read would embarrass you at the ten-minute mark. If a passage fails on one of these, try a different voice before you rewrite the text — voice choice fixes most pacing and tone complaints. The tool also lets you judge a chapter's opening and ending separately: narrate the first 300 words and the last 300 words as their own passes and check that the voice enters strong and exits clean."
+    },
+    {
+      "id": "test-the-hard-page",
+      "title": "Test the hardest page, not the prettiest",
+      "body": "Finally, judge AI audiobook narration on the hardest page you have, not the prettiest. A lyrical opening flatters every engine; a page of three-character dialogue, or a paragraph of statistics, exposes the differences. Test the hard page and the easy pages take care of themselves: if the hard page passes, book the voice; if it fails, fix the text and re-run — both outcomes cost minutes."
+    },
+    {
+      "id": "prepare-the-text",
+      "title": "Prepare your chapters before you narrate",
+      "body": "AI audiobook narration reads exactly what you give it, so preparation is quality control. Clean the text before it reaches the tool: strip running headers, page numbers and footnote markers, and keep paragraph breaks intact, because the engine uses them as pause cues. Spell out anything a listener cannot parse from print — 'Dr.' becomes 'Doctor', '5 km' becomes 'five kilometers'. The editable sample already sitting in the tool's text box shows the shape a passage should arrive in: a chapter heading, a blank line, then clean prose."
+    },
+    {
+      "id": "split-into-chapters",
+      "title": "Split the book chapter by chapter",
+      "body": "Then split the book into chapters, one chapter per narrated pass, exactly as the [EPUB to audiobook guide](/epub-to-audiobook-convert-an/) recommends for files: copy out one chapter, narrate it, listen to it. Cut long chapters at scene breaks instead, and aim for the 20-to-40-minute listening range that gives listeners natural resume points while keeping each pass inside the tool's 12,000-character limit. At the typical 155 words per minute, a 3,000-word chapter runs about 19 minutes, comfortably inside that range. Prepare all the chapters first, then narrate them in order — AI audiobook narration rewards batching, because your ear calibrates to the voice as you go."
+    },
+    {
+      "id": "keep-the-chapter-heading",
+      "title": "Keep the chapter heading at the top",
+      "body": "Keep the chapter heading at the top of each passage. It anchors the narrator's tone at a chapter opening, and it names the result when you download the audio, so a book narrated chapter by chapter stays organized. Books prepared this way also carry clean breaks into whatever chaptered format the store finally requires, because the pauses are already in the right places — and prepared, consistently headed text is what keeps AI audiobook narration even from chapter one to chapter thirty."
+    },
+    {
+      "id": "length-and-file-size",
+      "title": "How long the audio runs and how large the files get",
+      "table": {
+        "caption": "Finished length and 64 kbps mono MP3 size at the typical 155 wpm pace",
+        "columns": [
+          "Chapter word count",
+          "Finished length",
+          "64 kbps mono MP3"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "3,000 words",
+              "≈ 19 min",
+              "≈ 9.3 MB"
+            ]
+          },
+          {
+            "cells": [
+              "10,000 words",
+              "≈ 1 hr 5 min",
+              "≈ 31 MB"
+            ]
+          },
+          {
+            "cells": [
+              "50,000 words",
+              "≈ 5 hr 23 min",
+              "≈ 155 MB"
+            ]
+          }
+        ]
+      },
+      "body": "AI audiobook narration length follows from word count, and file size follows from length — two formulas, both from the site's verified calculator facts. Length: minutes = word count ÷ narration pace, with 155 words per minute the typical pace; the [audiobook length calculator](/guides/audiobook-length-calculator/) keeps the full 150–160 wpm table, or 9,300 words per finished hour at the midpoint. Size: MB = finished hours × 28.8, because 64 kbps mono MP3 — the rate audiobook distributors such as ACX accept — is 64,000 bits × 3,600 seconds ÷ 8 = 28.8 MB per finished hour."
+    },
+    {
+      "id": "a-checked-example",
+      "title": "A checked example you can re-run",
+      "body": "Independently checked example: a 50,000-word book at 155 wpm runs 50,000 ÷ 155 = 322.6 minutes, about 5 hours 23 minutes of finished audio, and 5.38 hours × 28.8 MB ≈ 155 MB at 64 kbps mono. The units cancel cleanly — words over words-per-minute leaves minutes, hours times megabytes-per-hour leaves megabytes — so re-run the arithmetic for any chapter in seconds. The calculator page shows the same math at book scale: 80,000 words gives 8 hours 36 minutes, about 248 MB. For the preview above the meaning is practical: the estimate tells you whether a chapter split is right before you narrate it, and AI audiobook narration makes redoing a chapter cheap, so let the estimates drive the splits and let your ears make the final call."
+    },
+    {
+      "id": "the-per-chapter-workflow",
+      "title": "The per-chapter AI audiobook narration workflow",
+      "body": "Run every chapter through the same five steps and the whole book stays consistent. One: clean the chapter text — no headers, no page numbers, abbreviations spelled out. Two: check the chapter's length against the table above; a chapter far outside the 20-to-40-minute range gets split or merged. Three: paste it into the tool with the chapter heading at the top and narrate with your chosen voice — this pass is your AI audiobook narration draft."
+    },
+    {
+      "id": "fix-the-text-not-the-take",
+      "title": "Fix the text, not just the take",
+      "body": "Four: listen with the two-pass method — once as a listener, once with the text in front of you — and note any line the voice mangles. Five: fix the text, not the take. Where AI audiobook narration mispronounces a name, respell it the way it sounds; where it rushes, add a comma; where it glues a dialogue tag, start a new paragraph, then re-narrate the fixed passage. Logged this way, a 30-chapter book becomes thirty small repeatable sessions instead of one intimidating recording project, and that is the real advantage AI audiobook narration offers a solo author: the cost of a redo is minutes, so the standard never has to slip."
+    },
+    {
+      "id": "what-the-preview-cannot-do",
+      "title": "What a browser preview cannot tell you",
+      "body": "Be honest about the limits. A browser preview judges the read: pronunciation, pacing, pauses and voice fit. It does not master audio to a distributor's loudness spec, it does not add the clean room-tone handles stores require at chapter heads and tails, and it cannot hear fatigue across a ten-hour book the way a human director does. Plan for those steps after the preview: narrate and judge chapter by chapter here, then finish the accepted takes in your audio editor before upload. Budget the extra pass now and AI audiobook narration still saves you the cost of a studio read that misses."
+    },
+    {
+      "id": "choose-a-voice",
+      "title": "Choosing a narration voice",
+      "body": "Voice choice is where AI audiobook narration stops sounding generic and starts sounding like your book. The tool at the top of this page includes six English voices — two female and two male American voices, plus a female and a male British voice — each with its own pace and texture. Match the voice to the book rather than to your private taste: warm, measured reads suit literary fiction and narrative nonfiction; brighter, brisker reads suit thrillers and self-help; and a British read often signals classic, historical or cozy material to listeners."
+    },
+    {
+      "id": "audition-and-score-each-voice",
+      "title": "Audition and score each voice",
+      "body": "Audition voices the way you judged quality: one passage, several voices, same headphones. Give each candidate the hard page — dialogue, jargon and all — and keep the one whose pronunciation of your recurring names needs no excuses, because AI audiobook narration voices differ most on exactly the material that matters: names, dialogue and numbers. A voice you choose for a 90,000-word book is a voice listeners will hear for nine hours, so audition it at chapter length, not sentence length, and write the choice down: a book must stay in one voice from chapter one to the end. Score each candidate on three things — pronunciation of your hardest words, pacing against the 155 wpm target, and whether dialogue speakers stay distinguishable. Judged on your own text, AI audiobook narration voices sort quickly: one or two will clearly fit the book."
+    },
+    {
+      "id": "hear-your-book-first",
+      "title": "Hear your book before you record it",
+      "body": "The method is short: judge on your own hardest page, prepare chapters that respect pauses and resume points, plan length and file size with the formulas, and audition voices on the same passage. The free tool at the top of this page does the narrating — paste, pick, press, listen — with nothing uploaded and no account. Treat AI audiobook narration as the cheapest rehearsal your book will ever get, and use it before you spend a single hour recording."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the tool upload my text anywhere?",
+      "answer": "No. The preview is synthesized on your own device, in your browser, and nothing uploads — no account, no server copy of your passage. That is also why the first narrate press takes a moment: the voice model loads onto your machine before it speaks."
+    },
+    {
+      "question": "How much text should I test before judging a voice?",
+      "answer": "About 300 to 500 words that include dialogue and your hardest proper nouns. At 155 words per minute that is roughly two to three minutes of audio — long enough to hear the pacing settle, short enough to audition several voices in one sitting. It is the cheapest moment in AI audiobook narration to change your mind, because nothing is recorded yet."
+    },
+    {
+      "question": "Can I narrate a whole book with the free preview?",
+      "answer": "One chapter at a time, yes: paste up to 12,000 characters per pass and keep each chapter's audio as you go. Whole-book cloud narration, with downloadable MP3 chapters and a full-book M4B, is planned and listed on [the pricing page](/pricing/). The free preview is where you judge quality and prepare chapters, and judged chapter by chapter, AI audiobook narration stays even across the whole book."
+    },
+    {
+      "question": "Is AI audiobook narration allowed on audiobook stores?",
+      "answer": "Store rules differ and they change: some distributors accept synthetic voices with disclosure, others restrict them, and the terms sit with your distributor rather than with this tool. Check the current terms before you publish a full book. What the preview reliably tells you today is whether the narration quality clears your own bar — the same bar AI audiobook narration must clear in any store that accepts it."
+    },
+    {
+      "question": "How do I judge AI audiobook narration fairly?",
+      "answer": "Use your own hardest page, listen twice — once as a listener, once as a producer with the text in front of you — and compare at least two voices on the same passage before you decide. Judged that way, the verdict reflects your book, not a demo."
+    }
+  ],
+  "schema": null
+}
