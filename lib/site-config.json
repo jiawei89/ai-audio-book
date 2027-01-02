@@ -97,6 +97,54 @@
       "lastModified": "2026-12-31"
     },
     {
+      "path": "/guides/ai-audiobook-narration/",
+      "contentKey": "ai-audiobook-narration",
+      "title": "AI Audiobook Narration — Judge Quality, Prepare Chapters, Choose a Voice",
+      "description": "Judge AI audiobook narration on your own text: paste a chapter into the free in-browser preview, hear it read aloud, prepare your chapters, and choose the voice that fits your book.",
+      "index": true,
+      "canonical": "/guides/ai-audiobook-narration/",
+      "navLabel": "AI audiobook narration",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "requiredStates": [
+        "empty",
+        "ready"
+      ],
+      "requiredActions": [
+        "enter_word_count",
+        "read_estimate",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
+      "path": "/guides/m4b-vs-mp3/",
+      "contentKey": "m4b-vs-mp3",
+      "title": "M4B vs MP3 — Choosing the Delivery Format for Your Finished Audiobook",
+      "description": "M4B vs MP3 for a finished audiobook: file-size math at 64 kbps mono, chapter markers, and store acceptance — with a size estimator you can edit in the browser.",
+      "index": true,
+      "canonical": "/guides/m4b-vs-mp3/",
+      "navLabel": "M4B vs MP3",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "requiredStates": [
+        "empty",
+        "ready"
+      ],
+      "requiredActions": [
+        "enter_word_count",
+        "read_estimate",
+        "follow_contextual_cta"
+      ],
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
+    },
+    {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Pricing — AI Audio Book — Free Preview, Cloud Plans From $5",
